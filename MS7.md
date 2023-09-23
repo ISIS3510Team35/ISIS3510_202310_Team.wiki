@@ -83,3 +83,6 @@ Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/gugu
 
 ### Flutter prototype:
 https://youtu.be/zJn8i11Fn-c
+
+### Kotlin prototype:
+https://youtu.be/BVtm8-e2cCU
