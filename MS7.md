@@ -50,7 +50,7 @@ Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/gugu
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/9029c3b5-43a8-477d-997e-2803c91defd1)
 
 #### Home View
-![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/6cf3c526-1322-4bd6-891a-8742859b382b)
+<img width="362" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/69613310/fda805a4-f4b7-4693-b33c-0951accc15de">
 
 #### Home View with filters
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/15b277a2-a6c3-439d-a3c7-f7939847565f)
