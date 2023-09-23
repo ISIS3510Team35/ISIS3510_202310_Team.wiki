@@ -56,7 +56,7 @@ Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/gugu
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/15b277a2-a6c3-439d-a3c7-f7939847565f)
 
 #### Restaurants Offer
-<img width="311" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/69613310/fe578a78-925b-4ca7-ab75-23d25f8c27f7">
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/b33155bb-4962-436a-a982-4b2fcae1e534)
 
 #### Restaurants Offer with filters
 <img width="348" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/69613310/3c093559-6c5d-4bc3-b803-754d3afd4b63">
