@@ -76,7 +76,7 @@ Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/gugu
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/966a7817-431b-4898-b16f-690ddec76560)
 
 #### Color Palette
-![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/59b8bd0a-6bc4-434f-b70e-9711eacb7745)
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/44402882-b855-410e-97a1-820424d8dd7e)
 
 #### Components
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/1611d23c-ce7a-45bf-acfc-57feba9228bc)
