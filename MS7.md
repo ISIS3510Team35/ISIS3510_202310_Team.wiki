@@ -81,3 +81,5 @@ Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/gugu
 #### Components
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/1611d23c-ce7a-45bf-acfc-57feba9228bc)
 
+### Flutter prototype:
+https://youtu.be/zJn8i11Fn-c
