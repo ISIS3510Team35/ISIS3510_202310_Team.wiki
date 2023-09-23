@@ -65,7 +65,7 @@ Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/gugu
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/8dd536e7-cd5d-4e9d-88b1-c2b074af39e5)
 
 #### Product Offer View
-<img width="348" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/69613310/0e3bb0e1-ca13-49e2-bd95-71c01ae18292">
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/1a380736-a5fb-4f26-a71e-b6c65c3b8782)
 
 
 
