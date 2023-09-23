@@ -2,7 +2,7 @@
 
 ### Mockup
 
-Link to Figma: https://www.figma.com/file/guguifh03NnG1GIC8LTOQj/fUdAppViews_TEAM?type=design&node-id=0%3A1&mode=design&t=dFT178uv7PuJvPNk-1
+Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/guguifh03NnG1GIC8LTOQj/fUdAppViews_TEAM?type=design&node-id=0%3A1&mode=design&t=dFT178uv7PuJvPNk-1)
 
 #### Login View
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/60323b9b-90b7-493d-8491-ae27446d7a74)
