@@ -2,6 +2,8 @@
 
 ### Mockup
 
+Link to Figma: https://www.figma.com/file/guguifh03NnG1GIC8LTOQj/fUdAppViews_TEAM?type=design&node-id=0%3A1&mode=design&t=dFT178uv7PuJvPNk-1
+
 #### Login View
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/60323b9b-90b7-493d-8491-ae27446d7a74)
 
@@ -29,6 +31,14 @@
 
 
 
-### Solution
+### Design System
 
-Our solution, the University Gastronomic Offer mobile application, addresses the common problem faced by university students in finding accessible and appealing lunch options near campus. We offer a comprehensive and user-friendly platform that revolutionizes the dining experience for students, enhancing their overall well-being and academic efficiency.
+#### Font Letter
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/966a7817-431b-4898-b16f-690ddec76560)
+
+#### Color Palette
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/59b8bd0a-6bc4-434f-b70e-9711eacb7745)
+
+#### Components
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/1611d23c-ce7a-45bf-acfc-57feba9228bc)
+
