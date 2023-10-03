@@ -28,6 +28,21 @@ Our University Gastronomic Offer mobile application offers a one-stop solution t
 
 * **Culinary Exploration:** Our app encourages culinary exploration by introducing students to a wide range of restaurants, including hidden gems that might be slightly farther from campus. This promotes a diverse dining experience.
 
+### How do the key features of the University Gastronomic Offer mobile application contribute to its value proposition?
+
+The key features of the University Gastronomic Offer app are designed to enhance its value proposition significantly. These features include comprehensive restaurant listings, detailed menus, student reviews, and customized preference options. Together, they simplify the process of finding suitable lunch options for students near campus, ultimately saving them time and energy. Additionally, the app encourages culinary exploration, introducing students to diverse dining experiences, which aligns with their preferences and dietary requirements. This not only boosts their overall well-being but also contributes to a more efficient and productive academic life.
+
+### In what ways do the University Gastronomic Offer app's features help students make informed dining choices near campus?
+
+The University Gastronomic Offer app helps students make informed dining choices through its various features. Comprehensive restaurant listings provide a complete overview of available options, and detailed menus allow students to plan their meals with ease. Student reviews offer transparency by sharing real experiences from peers, helping users gauge the quality and popularity of each restaurant. Moreover, the app considers diverse dietary preferences, financial constraints, and food limitations, enabling students to filter and search for restaurants that align with their specific needs. In essence, these features empower students to make well-informed decisions when it comes to their dining choices near campus.
+
+### How the smart features help me to generate value?
+
+Our application's primary focus is centered around GPS scanning and the integration of location-based data, a feature that is enriched by the incorporation of user-generated ratings. This advanced capability serves to optimize the user experience, simplifying the process of identifying top lunch destinations within their immediate surroundings. Through the utilization of GPS data and the inclusion of user reviews and ratings, this particular feature significantly augments the application's utility. It equips users with an expeditious and dependable method for discovering and selecting the highest-rated dining establishments in close proximity.
+
+### How the CAS features help me to generate value?
+
+The primary focus of our Context-Aware System is location-based convenience. Users can pinpoint their location on a map, and within that map, they will find the preferred dining options and restaurants they have previously selected. With this CAS, users can easily identify the nearest dining establishment for a hassle-free and enjoyable dining experience.
 
 ### Revenue Model
 
@@ -37,6 +52,8 @@ We define two main types of ads:
 * **Native Ads:** In the search section or in the restaurant catalog, some owners might want to position their products in the first results, so we propose a monthly fee to appear in the top results (indicating to users that it is an advertisement).  
 
 If the restaurant want to add a on app sales functionality (for example a pick & go service) we will charge a commission of the total sale.
+
+
 
 
 ### Mockup
