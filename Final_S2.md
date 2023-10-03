@@ -49,10 +49,24 @@ Here some of our first insight based on connections to the DB:
 
 ## **3. Architectural design (AD).**
 
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/1f5bc6ba-6d05-4c19-b491-5a05c463271d)
 
+https://drive.google.com/file/d/15y9UDnem-GCQlJhvIZ2wObWd-Eg8pBKi/view?usp=sharing
 
 ### Design patterns (AP).
 
+1. App services: We adopted this design pattern as it enabled us to decouple the classes utilized by the services from the classes responsible for their implementation. This, in turn, enhances code reusability and reduces complexity in each class.
+
+2. DAO: The reason for implementing DAO stems from our necessity to access various databases, each of which employs distinct formats for storing information. By employing DAO, we can seamlessly access this information without the need to constantly switch or adapt to different database formats.
+
+3. Singleton: Created of DB access, main app, GPS. This ensure that a class has only one instance and provides a global point of access to that instance, which can be valuable for managing shared resources or enforcing a single point of control within an application. It helps prevent multiple instances from being created, thus saving memory and maintaining consistency in the application's state.
+
+4. Factory: Use for the instance of restaurants and plates. Cause it abstracts the object creation process, it make it easier to adapt to changing requirements and promoting code reusability by centralizing the creation logic.
+
+5. MVVM (MVC / MVC Web): 
+* The Model represents the application's data and business logic. It is responsible for managing and manipulating the data, as well as enforcing the business rules of the application. For this case are the service with Firebase.
+* The View is responsible for presenting the user interface to the user. Each of the views.
+* The ViewModel acts as an intermediary between the Model and the View. We present it as a listener or controler in the sence that it exposes the data and commands that the View needs to display and interact with the data. 
 
 ## **4. List of implemented features (IF).**
 
