@@ -1,13 +1,5 @@
 ## **1. Business questions (BQs).**
 
-### Type 1
-
-#### How many app crashes were recorded over the past week?
-
-- **Importance for the App:** This question is important to the team because knowing if the app is crashing frequently is essential for us to take action and fix it. It helps us ensure a smoother user experience and maintain the app's reliability.
-
-- **Why this type:** It's type one because its response relates to the app's performance during user execution.
-
 ### Type 2
 
 #### What are the restaurants that offer promotions or discounts on the day?
@@ -70,3 +62,28 @@ Official Documentation Reference: Firebase is a robust platform offering a wide 
 
 ## **5. Ethics Video.**
 
+
+
+## Corrections:
+
+### Sprint 1
+
+
+### MS7
+
+1. *Value Proposition*: We YES include the answers to the following questions: How the smart features help me to generate value? How the CAS features help me to generate value?
+	* https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/MS7#how-do-the-key-features-of-the-university-gastronomic-offer-mobile-application-contribute-to-its-value-proposition
+	* https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/MS7#in-what-ways-do-the-university-gastronomic-offer-apps-features-help-students-make-informed-dining-choices-near-campus
+	* https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/MS7#how-the-smart-features-help-me-to-generate-value
+	* https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/MS7#how-the-cas-features-help-me-to-generate-value
+
+2. *Palette*: We YES include the rationale. It reflect why you chose each of those colors for your palette, the effect/experience you want to transfer to your users.
+	* https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/MS7#color-palette
+
+3. *Prototype*: All six views implemented with video and code support.
+	* https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/MS7#mockup
+	* https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/MS7#flutter-prototype
+	* https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/MS7#kotlin-prototype
+
+4. *Navigational Patterns*: Organize  navigation and flow of the info in the app.
+	* https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/MS7#navigation
