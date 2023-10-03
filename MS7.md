@@ -56,6 +56,15 @@ If the restaurant want to add a on app sales functionality (for example a pick &
 
 ### Mockup
 
+The six view approve by MARIO are:
+
+1. Login View / Login View with Native permissions
+2. Home View
+3. Filters
+4. Restaurants Offer
+5. Restaurant View
+6. Product Offer View
+
 Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/guguifh03NnG1GIC8LTOQj/fUdAppViews_TEAM?type=design&node-id=0%3A1&mode=design&t=dFT178uv7PuJvPNk-1)
 
 #### Login View
@@ -90,6 +99,12 @@ Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/gugu
 #### Font Letter
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/966a7817-431b-4898-b16f-690ddec76560)
 
+1. Readability: Crucial factor in enhancing user experience: readability. Users should be able to easily read restaurant names, menu items, reviews, and other content within the app. Manrope offers excellent legibility, especially on mobile screens. Clear and easily readable text ensures that users can quickly find the information they need without straining their eyes.
+
+2. Mobile Optimization: Looks good and remains legible on smaller screens. Manrope's design is well-suited for mobile, as it maintains readability and aesthetics across various screen sizes and resolutions. This ensures a seamless and pleasant experience for mobile users.
+
+Hierarchy and Consistency: Guide users effectively through the app's content, establish a clear typographic hierarchy. Utilize different font weights and styles (e.g., bold for headers, regular for body text) to distinguish between different types of information. Contribute to a cohesive and user-friendly design. It helps users intuitively understand the structure of the app and find what they're looking for.
+
 #### Color Palette
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/44402882-b855-410e-97a1-820424d8dd7e)
 
@@ -105,7 +120,9 @@ Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/gugu
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/1611d23c-ce7a-45bf-acfc-57feba9228bc)
 
 ### Flutter prototype:
-https://youtu.be/zJn8i11Fn-c
+* https://youtu.be/zJn8i11Fn-c
+* https://github.com/ISIS3510Team35/FlutterTeam
 
 ### Kotlin prototype:
-https://youtu.be/BVtm8-e2cCU
+* https://youtu.be/BVtm8-e2cCU
+* https://github.com/ISIS3510Team35/KotlinTeam
