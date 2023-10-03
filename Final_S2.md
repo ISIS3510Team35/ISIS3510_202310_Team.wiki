@@ -33,6 +33,10 @@ Official Documentation Reference: Firebase is a robust platform offering a wide 
 
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/e0536bd2-36e5-478e-a2e9-c39b2593c72c)
 
+Here some of our first insight based on connections to the DB:
+
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/75a111f0-2d53-466b-94a3-f7b1a5e94f9a)
+
 
 ## **3. Architectural design (AD).**
 
