@@ -37,9 +37,9 @@ We opted for Firebase as the chosen platform to facilitate the utilization of th
 
 Official Documentation Reference: Firebase is a robust platform offering a wide range of services for mobile and web app development. You can explore the official Firebase documentation at [Firebase Documentation](https://firebase.google.com/docs) for detailed information on its services and capabilities.
 
-![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/e0536bd2-36e5-478e-a2e9-c39b2593c72c)
-
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/5092cdd3-5140-4b16-99d1-91c39cbfc02b)
+
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/e0536bd2-36e5-478e-a2e9-c39b2593c72c)
 
 
 ## **3. Architectural design (AD).**
@@ -65,7 +65,7 @@ Official Documentation Reference: Firebase is a robust platform offering a wide 
 
 7. When you enter the university's range, it indicates that you are within the valid range of the application. (CAF/SM)
 
-8 .Redirect to Google Maps when searching for a restaurant's location: (External Services)
+8. Redirect to Google Maps when searching for a restaurant's location: (External Services)
 
 
 ## **5. Ethics Video.**
