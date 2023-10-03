@@ -47,14 +47,12 @@ The primary focus of our Context-Aware System is location-based convenience. Use
 ### Revenue Model
 
 The main source of income that we propose for the application are ads, since we believe that being a solution with a massive purpose it would not make sense to charge and it would be better to be a freemium app, however, if the user does not want ads, they can pay a one-time fee to be ad-free in the app.  
+
 We define two main types of ads:  
 * **Banner Ads:** In some specific views it would make sense to have banner ads not necessarily related with the app, we opt for this type of ads because they are not invasive and would not affect the normal use of the app. 
 * **Native Ads:** In the search section or in the restaurant catalog, some owners might want to position their products in the first results, so we propose a monthly fee to appear in the top results (indicating to users that it is an advertisement).  
 
 If the restaurant want to add a on app sales functionality (for example a pick & go service) we will charge a commission of the total sale.
-
-
-
 
 ### Mockup
 
@@ -94,6 +92,14 @@ Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/gugu
 
 #### Color Palette
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/44402882-b855-410e-97a1-820424d8dd7e)
+
+* FFEEAA (Light Yellow - Freshness, Warmth, Friendliness): This light yellow hue is reminiscent of a sunny day and invokes feelings of freshness and optimism. It serves as a warm invitation for users to explore dining options within the app. The use of this color signifies a commitment to using locally sourced, seasonal ingredients, aligning with eco-conscious and healthy values. This color is particularly well-suited for highlighting new arrivals, fresh ingredients, or special offers, providing a visually appealing and enticing user experience.
+
+* FF922D (Orange - Energy, Excitement): The vibrant orange chosen for your app radiates energy and excitement, effectively igniting users' appetites and enthusiasm for their next meal. It functions as a visual appetizer, stimulating the senses and generating anticipation. This color can be strategically applied to call-to-action buttons, such as "Order Now" or "See Today's Specials," encouraging users to take prompt action and engage with the app actively.
+
+* F55A51 (Deep Red - Passion, Intensity): Deep red exudes passion and intensity, forging a powerful emotional connection between users and the culinary offerings they discover through the app. It can be effectively utilized to highlight popular or highly-rated restaurants, fostering a sense of trust and reliability in user decision-making. Furthermore, this color can be employed to emphasize user reviews and ratings, facilitating informed choices and enhancing the overall user experience.
+
+* 1B1D24 (Dark Gray/Black - Solidity, Modernity): The dark gray or black background serves as a stable and sophisticated canvas that allows the vibrant colors to shine prominently. It imparts an aura of modernity and professionalism to the app's overall design. This color is well-suited for navigation menus, ensuring they are easy to read and navigate. Additionally, it creates a pleasing contrast that improves readability and enhances the overall user interface, elevating the user's interaction with the app.
 
 #### Components
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/1611d23c-ce7a-45bf-acfc-57feba9228bc)
