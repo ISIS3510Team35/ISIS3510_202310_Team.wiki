@@ -33,8 +33,19 @@
 
 ## **2. Analytics pipeline (AP).**
 
+We opted for Firebase as the chosen platform to facilitate the utilization of these services, primarily based on the recommendations provided by our teaching assistants. Firebase offers a comprehensive suite of services that empower us to construct our Analytics pipeline seamlessly. In this particular sprint, we employed the following Firebase services: Storage, which we utilized to store image URLs; Firestore, serving as the backbone for our databases; Authentication, which ensures secure user access; and Crashlytics, employed to capture telemetry data. Leveraging these Firebase services, we are well-equipped to compute essential Key Performance Indicators (KPIs) and commence our journey toward continuous improvement. For a visual representation of our system, please refer to the accompanying diagram.
+
+Official Documentation Reference: Firebase is a robust platform offering a wide range of services for mobile and web app development. You can explore the official Firebase documentation at [Firebase Documentation](https://firebase.google.com/docs) for detailed information on its services and capabilities.
+
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/e0536bd2-36e5-478e-a2e9-c39b2593c72c)
+
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/5092cdd3-5140-4b16-99d1-91c39cbfc02b)
+
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/9acf1b7c-b1c1-4a65-bc27-04e51b280d9c)
+
 
 ## **3. Architectural design (AD).**
+
 
 
 ### Design patterns (AP).
@@ -44,3 +55,4 @@
 
 
 ## **5. Ethics Video.**
+
