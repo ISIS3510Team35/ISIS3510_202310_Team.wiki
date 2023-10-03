@@ -91,7 +91,11 @@ Link to Figma: [FigmaProyect - GastronomicOffer](https://www.figma.com/file/gugu
 #### Product Offer View
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/1a380736-a5fb-4f26-a71e-b6c65c3b8782)
 
+### Navigation
 
+Navigating through the app will be  based on elements, icons, and gestures. This offers a user experience that is both intuitive and efficient. Elements such as buttons, menus, and input fields provide clear and recognizable touchpoints, making it easy for users to understand where they can interact with the app. Icons, when thoughtfully designed, serve as visual cues that convey information and actions concisely, reducing the need for textual explanations. Gestures, such as swiping, pinching, and tapping, enable natural and fluid interactions, mimicking real-world movements and enhancing the user's sense of control. 
+
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/b2ba1d87-a0e6-4414-8422-235bae6656bf)
 
 
 ### Design System
