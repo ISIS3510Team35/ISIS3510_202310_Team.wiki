@@ -10,3 +10,5 @@
 ## Sprint 2
 ### [MS6](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/MS6)
 ### [MS7](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/MS7)
+### [Final](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S2)
+
