@@ -95,6 +95,9 @@ https://drive.google.com/file/d/15y9UDnem-GCQlJhvIZ2wObWd-Eg8pBKi/view?usp=shari
 
 ### Sprint 1
 
+![EmpathyMap](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/da0f7b62-a9c8-485f-88c4-b0fdcbafdb89)
+
+
 
 ### MS7
 
