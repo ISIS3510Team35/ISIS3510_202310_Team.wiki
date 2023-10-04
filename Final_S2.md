@@ -88,7 +88,7 @@ https://drive.google.com/file/d/15y9UDnem-GCQlJhvIZ2wObWd-Eg8pBKi/view?usp=shari
 
 
 ## **5. Ethics Video.**
-
+[Ethical Implications](https://youtu.be/ypl0_w8aXnc)
 
 
 ## Corrections:
