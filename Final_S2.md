@@ -148,6 +148,93 @@ https://drive.google.com/file/d/15y9UDnem-GCQlJhvIZ2wObWd-Eg8pBKi/view?usp=shari
 **Execution Context:** The user sends a series of requests to search for specific vegan and health restaurants near the university.
 
 
+#### Quality Scenarios
+
+#### 3
+
+**Scenario Name:** Connectivity issues while searching
+
+**Quality Attributes:** Eventual connectivity
+
+**App Status and Context:** The user walks the campus while looking for a place to eat in the app. The app displays the restaurants near the user's location.
+
+**Changes in the Context:** The user enter in a zone with low connectivity
+
+**System Reaction:** Notify the user of connectivity issues and save the actual state to the local cache so the user can access the information offline.
+
+#### 7
+
+**Scenario Name:** Low Luminosity Environment
+
+**Quality Attributes:** Usability
+
+**App Status and Context:** The user is using the app to search for a restaurant during the evening in an area with minimal street lighting, resulting in low luminosity. The app is showing its views with a high level of brightness. 
+
+**Changes in the Context:** The user's phone screen is set to automatic brightness adjustment, reducing screen brightness due to the low ambient light.
+
+**System Reaction:** The app detects the low luminosity environment and automatically adjusts its user interface to provide enhanced visibility in low-light conditions. This includes increasing text size, enhancing contrast, and enabling a dark mode option if available, ensuring that users can comfortably navigate the app and read restaurant information even in challenging lighting conditions.
+
+#### 8
+
+**Scenario Name:** Voice Assistance for Blind Users
+
+**Quality Attributes:** Accessibility
+
+**App Status and Context:** The user is visually impaired and relies on a screen reader or voice assistant software to interact with their smartphone. The app provides the information using Text-to-Speech.
+
+**Changes in the Context:** The user launches the restaurant-finding app to search for nearby dining options using voice commands.
+
+**System Reaction:** The app provides auditory feedback and responds to voice commands, allowing visually impaired users to effortlessly search for restaurants, access menus, read reviews, and place orders using natural language. The user receives clear and detailed vocal descriptions of restaurant options, ensuring an inclusive and user-friendly experience for all.
+
+#### 9
+
+**Scenario Name:** Maintenance of the app
+
+**Quality Attributes:** Availability
+
+**App Status and Context:** The user just went out of class and wants to look up for food near the university since it's time for his lunch break. The app is displaying the login view.
+
+**Changes in the Context:** The user is trying to log in the app to look up for a food place to go and check all of the important information that he wants to know, however, the app is in maintenance at that moment
+
+**System Reaction:** The app displays a message to notify the user that the app is unavailable at that moment due to occasional maintenance
+
+#### 10
+
+**Scenario Name:** Users log in for an special offer
+
+**Quality Attributes:** Availability, Scalability
+
+**App Status and Context:** It's lunch time and a lot of students have heard about a food special offer near campus that has just been released. The app shows them the new offer in the restaurants view.
+
+**Changes in the Context:** They all log in the app to check if the special offer it's still available in the well-known restaurant that advertised it
+
+**System Reaction:** There's a significant growth in the amount of the requests per second that the app and the back have to process. As the system experiences a gradual increase in load, it scales resources such as CPU, memory, or network bandwidth to handle the additional demand. Response times may start to degrade slightly.
+
+#### 11
+
+**Scenario Name:** User Profile Deletion
+
+**Quality Attributes:** Data Privacy, Usability
+
+**App Status and Context:** The user has decided to delete their account and all associated data from the restaurant-finding app. The app is currently displaying the home view.
+
+**Changes in the Context:** The user initiates the account deletion process within the app settings.
+
+**System Reaction:** Upon receiving the account deletion request, the app verifies the user's identity through authentication to ensure data privacy and security. Once confirmed, the system permanently deletes all user data, including personal information, search history, and preferences. A confirmation message is displayed to the user, and they are logged out of the app.
+
+#### 12
+
+**Scenario Name:** Multilingual Support
+
+**Quality Attributes:** Internationalization, User Experience
+
+**App Status and Context:** The user is an international student who prefers using the app in their native language, which is not the default language of the app.
+
+**Changes in the Context:** The user accesses the app settings and selects their preferred language from a list of available languages. The app is currently displaying the home view.
+
+**System Reaction:** The app seamlessly switches its interface and content to the user's selected language, providing a localized experience. All menus, restaurant names, food descriptions, and user-generated content are displayed in the chosen language.
+
+
 ### MS7
 
 1. *Value Proposition*: We YES include the answers to the following questions: How the smart features help me to generate value? How the CAS features help me to generate value?
