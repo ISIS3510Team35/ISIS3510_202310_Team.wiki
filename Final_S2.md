@@ -111,6 +111,38 @@ https://drive.google.com/file/d/15y9UDnem-GCQlJhvIZ2wObWd-Eg8pBKi/view?usp=shari
 
 ![VD_MAP drawio (1)](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/145b714a-9ab3-4066-8a94-6493ed4634e3)
 
+#### Functional Scenarios
+
+#### 1
+
+**Context:** I just finished university after a long day of classes and just realized that I missed lunch due to all the work I had to do. I don't have much time to buy food, and I can't eat meat because I'm a vegetarian. I also have a work meeting as an assistant teacher. That's why I opened this new app and searched for vegetarian restaurants in the area. The app showed me the available options, their prices, and how far they were from my location. I'm thrilled that I can now purchase the lunch I need, which is of good quality and conveniently close to me.
+
+**User Action:** Since I couldn't lunch earlier and I need to look for food in a limited amount of time, I go into the app and search for vegetarian restaurants near my location.
+
+**System Response**: The app shows me the restaurants that are near my location. Each restaurant includes the offer, prices, and location. Filter by type of offer.
+
+**Execution Context:** The user is sending requests to search for specific type of restaurants in the app. 
+
+#### 9
+
+**Context:** It's a sunny day, and I've decided to have a picnic with friends at a park near my university campus. We're looking forward to a fun day outdoors and want to order some food for our picnic.
+
+**User Action:** Due to the proximity to the university campus, I decide to use the app and search for restaurants that offer picnic-friendly menu options. I'm specifically interested in restaurants that provide takeaway or delivery services to the park.
+
+**System Response:** The app presents me with a list of nearby restaurants known for their picnic-friendly menu choices. I can see details about each restaurant, such as the types of food they offer, prices, and whether they provide takeaway or delivery options. This makes it easy for me to select the perfect food options for our picnic, ensuring a delightful outdoor dining experience with my friends.
+
+**Execution Context:** The user is sending requests to search for specific restaurants that cater to a picnic outing with friends near the university campus.
+
+#### 10
+
+**Context:** I'm a newcomer at the university and I have made some friends during the first semesters of my undergraduate program. I have asked for some food recommendations near campus so I can eat healthier and continue with a balanced diet on my daily basis asa student, however, my friends do not know many restaurants in the area so they cannot give me a recommendation or a small review for a place that matches my needs. 
+
+**User Action:** I hear about a new app that shows the gastronomic offer near campus and I want to give it a try, so I install it in my phone. I open it and I want to look up for vegan options that are close to my current location, so I decide to use the filters available in the app to match my needs.
+
+**System Response:** The app lists many nearby food places that match the criteria that I specified. I can see the whole information of each one of the restaurants, mainly the menu and the prices of each dish.
+
+**Execution Context:** The user sends a series of requests to search for specific vegan and health restaurants near the university.
+
 
 ### MS7
 
