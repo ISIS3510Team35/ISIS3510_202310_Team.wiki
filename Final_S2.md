@@ -95,8 +95,21 @@ https://drive.google.com/file/d/15y9UDnem-GCQlJhvIZ2wObWd-Eg8pBKi/view?usp=shari
 
 ### Sprint 1
 
+#### Empathy Map
 ![EmpathyMap](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/da0f7b62-a9c8-485f-88c4-b0fdcbafdb89)
 
+
+#### Business Questions
+
+#### Among the most popular features available in the last version of the app, which one has the highest user engagement (measured by amount of time spent on the feature) and also does not crash frequently? (Type 5)
+
+- **Importance for the App:** Understanding the relationship between user engagement and feature stability can guide us in making informed decisions about feature prioritization and optimization.
+
+- **Why this type:** This question combines elements of type 2 (user engagement) and type 1 (app stability) inquiries. It helps us identify if the most popular features are also the most stable, allowing us to focus on enhancing both user experience and app performance.
+
+#### Updated VD Map
+
+![VD_MAP drawio (1)](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/145b714a-9ab3-4066-8a94-6493ed4634e3)
 
 
 ### MS7
