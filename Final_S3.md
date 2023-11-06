@@ -1,5 +1,34 @@
-# 1. Eventual Connectivity Strategies
+## 1. Eventual Connectivity Strategies
 
+In order to define a complete schema for handling the eventual connectivity scenarios, we are dividing them into the different views.
+
+### Login View
+
+* **Event Description:**
+
+* **System Response:**
+
+* **Possible Antipatterns:**
+
+* **Caching + Retrieving Strategy:**
+
+* **Storage Type:**
+
+* **Storage Data Type:**
+
+### Home View
+
+* **Event Description:**
+
+* **System Response:**
+
+* **Possible Antipatterns:**
+
+* **Caching + Retrieving Strategy:**
+
+* **Storage Type:**
+
+* **Storage Data Type:**
 
 # 2. Implemented Features
 
