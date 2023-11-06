@@ -30,6 +30,49 @@ In order to define a complete schema for handling the eventual connectivity scen
 
 * **Storage Data Type:**
 
+### Plate
+
+* **Event Description:**
+
+* **System Response:**
+
+* **Possible Antipatterns:**
+
+* **Caching + Retrieving Strategy:**
+
+* **Storage Type:**
+
+* **Storage Data Type:**
+
+### Restaurantes
+
+* **Event Description:**
+
+* **System Response:**
+
+* **Possible Antipatterns:**
+
+* **Caching + Retrieving Strategy:**
+
+* **Storage Type:**
+
+* **Storage Data Type:**
+
+### Filtros
+
+* **Event Description:**
+
+* **System Response:**
+
+* **Possible Antipatterns:**
+
+* **Caching + Retrieving Strategy:**
+
+* **Storage Type:**
+
+* **Storage Data Type:**
+
+
 # 2. Implemented Features
 
 
