@@ -29,33 +29,19 @@ In order to define a complete schema for handling the eventual connectivity scen
 
 * **Storage Data Type:** The data is organized within a single table, following the schema of a relational database, with relationships established as necessary. This enables efficient management and retrieval of related information.
 
-### Plate
+### Plate & Restaurants
 
-* **Event Description:**
+* **Event Description:** While navigating through the app, users anticipate accessing detailed information about plates and restaurants. In the event of a lost connection, the system endeavors to preserve critical information or notifies the user accordingly.
 
-* **System Response:**
+* **System Response:** In such scenarios, the system notifies the user that the displayed information is from the last saved version, if it was saved previously. It displays pertinent details, even if partially available. However, if complete local storage of all information is not feasible, the app notifies the user accordingly.
 
-* **Possible Antipatterns:**
+* **Possible Antipatterns:** The app might display a message to inform the user about the situation, along with providing partial information about certain details.
 
-* **Caching + Retrieving Strategy:**
+* **Caching + Retrieving Strategy:** The application stores essential details of each object to enable swift retrieval when needed.
 
-* **Storage Type:**
+* **Storage Type:** The stored data is retrieved from the same table used for storing the top-rated items and offers, thus utilizing a table-based storage system.
 
-* **Storage Data Type:**
-
-### Restaurantes
-
-* **Event Description:**
-
-* **System Response:**
-
-* **Possible Antipatterns:**
-
-* **Caching + Retrieving Strategy:**
-
-* **Storage Type:**
-
-* **Storage Data Type:**
+* **Storage Data Type:** The information is organized in an SQL Table, leveraging the benefits of a relational database, ensuring efficient data management and retrieval.
 
 ### Filtros
 
