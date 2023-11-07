@@ -133,7 +133,7 @@ To establish the best strategies, we address several key aspects:
 - **Storage Limitations in Devices:**
   - Local storage is only utilized if the user's device has sufficient space available.
 
-Strategies
+## Strategies
 - Use local storage and cache to retrieve data and send it to the database later.
 - Messages informing when the connection is lost.
 - Block the requests until the connection is available.
@@ -141,8 +141,32 @@ Strategies
 
 # 5. Local storage strategies:
 
-- Caching
-- Database
+## Caching Images in Disk (Cache falling back to network)
+
+In our app, we employ local storage to cache images efficiently. The Coil library automates this process, but for optimizing storage usage, we manually configure certain parameters. Our objective is to ensure that we don't excessively consume device storage, so we've established a policy where a maximum of 3% of the available storage space is allocated for caching images locally. To maintain traceability we also set the cache directory (cacheDir) as the location for storing these images. This setting is not the default, but it helps the device identify which information can be deleted in case the disk runs out of space.
+
+```kotlin
+ImageLoader(this).newBuilder()
+            .diskCachePolicy(CachePolicy.ENABLED)
+            .diskCache {
+                DiskCache.Builder()
+                    .maxSizePercent(0.03)
+                    .directory(cacheDir)
+                    .build()
+            }
+```
+
+When caching images on local disk we use the strategy falling back to network, . As a result we do not perform network checks to determine if we already have the image stored locally, if we store a image in local disk the likelyhood that the image change is very low and also is also not sensible data that will cause problems if it is not updated. This strategy optimizes performance and minimizes unnecessary network requests.
+
+## Database (Cache then network)
+
+We use a database to store information related to dishes, restaurants, and user data. To enhance data retrieval speed and manage offline resources efficiently, we have implemented the Repository pattern. Our primary approach for handling eventual connectivity issues is "Cache then Network." In order to decrease loading times, we first fetch cached data. After that, the repository invokes a singleton network object within a coroutine, which consults the data collection stored in Firebase and updates information as required.
+
+It is very important to update data because some of them are for example prices and the user will falsely believe, to thats why we implement here Cache then Network and not Cache Falling Back to Network, we show what we have in cache but we checked if the data is updated. 
+
+In the next image it can be seen how we handled the information. All these layers are clearly delimited in our code.
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/c432e3ed-164f-4a5b-9ab6-cef3cb609465)
+Source: https://marcoatschaefer.medium.com/onion-architecture-explained-building-maintainable-software-54996ff8e464
 
 # 6. Multi threading strategies
 
