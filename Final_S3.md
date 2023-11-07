@@ -177,8 +177,11 @@ Source: https://marcoatschaefer.medium.com/onion-architecture-explained-building
 
 # 6. Multi threading strategies
 
-- Flutter isolates
-- Coroutines
+- Loading Images Asynchorinusly. In that case we use multiple threads.
+
+- Accessing DB, we use courutines and isolates (for Kotlin and Flutter) to retrieve information without messing with the main thread
+
+- Making requests to internet.
 
 # 7. Caching strategies
 
@@ -197,7 +200,6 @@ ImageLoader(this).newBuilder()
 
 # Ethics Video
 
-# Individual Contributions
 
 # Individual Contributions
 
