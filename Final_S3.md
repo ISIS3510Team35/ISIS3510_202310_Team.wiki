@@ -4,17 +4,17 @@ In order to define a complete schema for handling the eventual connectivity scen
 
 ### Login View
 
-* **Event Description:**
+* **Event Description:** The login view is responsible for capturing user login credentials and initiating the login process. For this view or team designed the classic two fields for an user to authenticate; the username or email and the corresponding password to those.
 
-* **System Response:**
+* **System Response:** After the user provides the login credentials, the system attempts to authenticate the user. It then responds with an error message if the login fails. In case the login succeeds the user is redirected to the home view.
 
-* **Possible Antipatterns:**
+* **Possible Antipatterns:** Some possible antipatterns could be the unsecured storage of login information and the inefficient login processes that could lead to delays or errors in authentication.
 
-* **Caching + Retrieving Strategy:**
+* **Caching + Retrieving Strategy:** The system needs caching and retrieving strategies at the moment of the authentication process of the login. We make a petition to the firebase database in the cloud and retrieve the users collection, which has all the registered users at the moment.
 
-* **Storage Type:**
+* **Storage Type:** Use secure local storage for caching login credentials. This data is store in data structures that ensures fast access to them and data protection regulations.
 
-* **Storage Data Type:**
+* **Storage Data Type:** We store the login credentials needed for the authentication process, in our case the user and the password. The data types of the login credentials are both strings. This is because the user or email could make use of all the characters in the alphabet, any number and special characters in the ASCII table. For the password, if us, the developers limited the use of any of these 3 types mentioned previously then the password is going to be less secure and more easy to decipher.
 
 ### Home View
 
