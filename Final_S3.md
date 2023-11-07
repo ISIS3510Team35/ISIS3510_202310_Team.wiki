@@ -96,6 +96,14 @@ In order to define a complete schema for handling the eventual connectivity scen
 
 - **Why this type:** It's type one because its response relates to the app's performance during user execution.
 
+### Type 2
+
+#### Which were the students' favorite ?
+
+- **Importance for the App:** This information is important for the user, because they can save their favorite dishes so they can repeat them later, benefiting the experience on the app.
+
+- **Why this type:** It is a type 2 question because the user is the consumer of the answer, so they can see what their favorite dishes are in the application, benefiting the user experience.
+
 ### Type 3
 
 ####  Which section is more frequently used by users, 'My Favorites' or 'Promotions'?
@@ -104,13 +112,6 @@ In order to define a complete schema for handling the eventual connectivity scen
 
 - **Why this type:** Because the user experience is enhanced when developers redesign the view accordingly, but the data is not shown to the user.
 
-### Type 4
-
-#### Which were the students' favorite ?
-
-- **Importance for the App:** This information is important for third-party companies, such as restaurants or bars, because they can see the special plates students feel the most interested in. 
-
-- **Why this type:** We, as a business, can make profit from selling this data to restaurant managers so that they can make decisions about what special offers to sell. Also it benefit the user experience.
 
 # 4. Eventual connectivity strategies:
 
