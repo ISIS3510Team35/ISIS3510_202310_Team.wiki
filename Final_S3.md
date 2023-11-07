@@ -199,7 +199,7 @@ ImageLoader(this).newBuilder()
 ```
 
 # Ethics Video
-
+[Ethics Video](https://youtu.be/GBqyNoCzweY)
 
 # Individual Contributions
 
