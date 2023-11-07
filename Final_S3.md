@@ -195,4 +195,52 @@ ImageLoader(this).newBuilder()
             }
 ```
 
-# Ethic Video
+# Ethics Video
+
+# Individual Contributions
+
+# Individual Contributions
+
+All members equally contributed to the Sprint 3 Deliverable.
+
+**Daniel Andrés Bernal Cáceres**
+
+* Redaction and improvement of Wiki Organization
+* Implementation BQ Type 3. [Which section is more frequently used by users, 'My Favorites' or 'Promotions'?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S3#which-section-is-more-frequently-used-by-users-my-favorites-or-promotions)
+* Participate in Local Storage and Caching Strategies
+* Participate in the meetings discussing possible solutions.
+
+**Juan Pablo Martinez Pineda**
+
+* Redaction and improvement of Wiki Organization
+* Implementation BQ Type 2. [Which were the students' favorite ?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S3#which-were-the-students-favorite-)
+* Participate in Local Storage and Caching Strategies
+* Participate in the meetings discussing possible solutions.
+
+**Daniel Fernando Gómez Barrera**
+
+* Redaction and improvement of Wiki Organization
+* Implementation 2 BQ Type 1. [How long did the app take (ms) in average to load ?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S3#how-long-did-the-app-take-ms-in-average-to-load-) [How many app crashes were recorded over the past week?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S3#how-many-app-crashes-were-recorded-over-the-past-week)
+* Participate in Local Storage and Caching Strategies
+* Participate in the meetings discussing possible solutions.
+
+**Melissa Lizeth Contreras Rojas**
+
+* Redaction and improvement of Wiki Organization
+* Implementation BQ Type 3. [Which section is more frequently used by users, 'My Favorites' or 'Promotions'?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S3#which-section-is-more-frequently-used-by-users-my-favorites-or-promotions)
+* Participate in Local Storage and Caching Strategies
+* Participate in the meetings discussing possible solutions.
+
+**Santiago Bobadilla Suarez**
+
+* Redaction and improvement of Wiki Organization
+* Implementation 2 BQ Type 1. [How long did the app take (ms) in average to load ?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S3#how-long-did-the-app-take-ms-in-average-to-load-) [How many app crashes were recorded over the past week?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S3#how-many-app-crashes-were-recorded-over-the-past-week)
+* Participate in Local Storage and Caching Strategies
+* Participate in the meetings discussing possible solutions.
+
+**Daniel Martínez Calle**
+
+* Redaction and improvement of Wiki Organization
+* Implementation BQ Type 3. [Which section is more frequently used by users, 'My Favorites' or 'Promotions'?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S3#which-section-is-more-frequently-used-by-users-my-favorites-or-promotions)
+* Participate in Local Storage and Caching Strategies
+* Participate in the meetings discussing possible solutions.
