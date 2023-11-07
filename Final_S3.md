@@ -17,18 +17,17 @@ In order to define a complete schema for handling the eventual connectivity scen
 * **Storage Data Type:** We store the login credentials needed for the authentication process, in our case the user and the password. The data types of the login credentials are both strings. This is because the user or email could make use of all the characters in the alphabet, any number and special characters in the ASCII table. For the password, if us, the developers limited the use of any of these 3 types mentioned previously then the password is going to be less secure and more easy to decipher.
 
 ### Home View
+* **Event Description:** The Home View is responsible for displaying the top-rated plates, those currently on offer, and the user's favorites. It is designed to ensure that users can access this information even when an internet connection is unavailable.
 
-* **Event Description:**
+* **System Response:** In response to this event, the system checks the local storage on the user's phone to retrieve the required information. It then presents the available data to the user based on this response.
 
-* **System Response:**
+* **Possible Antipatterns:** One common approach to address this situation is to employ caching and local storage. However, if the amount of information is substantial, it's advisable to inform the user with a message indicating the unavailability of certain data.
 
-* **Possible Antipatterns:**
+* **Caching + Retrieving Strategy:** The device employs a caching and retrieving strategy where it stores only essential files for each card.
 
-* **Caching + Retrieving Strategy:**
+* **Storage Type:** SQL Table is used for storing the data.
 
-* **Storage Type:**
-
-* **Storage Data Type:**
+* **Storage Data Type:** The data is organized within a single table, following the schema of a relational database, with relationships established as necessary. This enables efficient management and retrieval of related information.
 
 ### Plate
 
