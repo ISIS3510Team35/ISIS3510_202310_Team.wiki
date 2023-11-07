@@ -114,9 +114,30 @@ In order to define a complete schema for handling the eventual connectivity scen
 
 # 4. Eventual connectivity strategies:
 
+## Analysis
+
+To establish the best strategies, we address several key aspects:
+
+- **Single Points of Failure:**
+  - In the login process, users may be unable to enter if they lack connectivity, leading to the app not loading.
+  - The HomeView should ideally display products and restaurants; without connectivity, users may encounter empty screens and potentially encounter IndexOutOfBounds errors.
+  - In the search view, a lack of connectivity can result in users expecting search results that won't be available.
+  - When the app loads basic information in cache but lacks detailed data, users might enter a detailed view and find no content.
+  - On the user's first app launch, it is expected that they log in, and the app loads seamlessly. Without logging in, access to the app should be restricted.
+
+- **Features Requiring an Offline Experience:**
+  - Searching for elements stored in cache.
+  - Accessing favorite products.
+  - Displaying products (images and data) on the HomeView.
+
+- **Storage Limitations in Devices:**
+  - Local storage is only utilized if the user's device has sufficient space available.
+
+Strategies
 - Use local storage and cache to retrieve data and send it to the database later.
 - Messages informing when the connection is lost.
 - Block the requests until the connection is available.
+- Implement specific policies for disk and memory usage
 
 # 5. Local storage strategies:
 
