@@ -1,3 +1,9 @@
+# CODE:
+
+* [Flutter](https://github.com/ISIS3510Team35/FlutterTeam)
+* [Kotlin](https://github.com/ISIS3510Team35/KotlinTeam)
+
+
 ## 1. Eventual Connectivity Strategies
 
 In order to define a complete schema for handling the eventual connectivity scenarios, we are dividing them into the different views.
@@ -176,8 +182,17 @@ Source: https://marcoatschaefer.medium.com/onion-architecture-explained-building
 
 # 7. Caching strategies
 
-- Network only
-- Cache only
-- Caching falling back to network
+Our implementation uses chache images in memory. The library used in images in both plattforms allows for set caching policies. In this case we set a percentage of the application available memory. Also we check the weak references option that allows to the Garbage Collector free space dinamically if the device runs out of memory.
+
+```kotlin
+ImageLoader(this).newBuilder()
+            .memoryCachePolicy(CachePolicy.ENABLED)
+            .memoryCache {
+                MemoryCache.Builder(this)
+                    .maxSizePercent(0.1)
+                    .weakReferencesEnabled(true)
+                    .build()
+            }
+```
 
 # Ethic Video
