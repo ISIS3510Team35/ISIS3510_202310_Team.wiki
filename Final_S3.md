@@ -111,6 +111,8 @@ In order to define a complete schema for handling the eventual connectivity scen
 
 - **Why this type:** It's type one because its response relates to the app's performance during user execution.
 
+### Type 3
+
 ####  Which section is more frequently used by users, 'My Favorites' or 'Promotions'?
 
 - **Importance for the App:** The developers need this information in order to adjust the view's structure, considering the most frequently used section.
