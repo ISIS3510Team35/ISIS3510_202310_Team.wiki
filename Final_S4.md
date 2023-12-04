@@ -88,3 +88,23 @@ These numbers provide insights into the memory usage patterns of the application
 
 ## 4. Pos Profiling
 
+
+# Flutter Team
+## 2. Pre Profiling
+![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/144629da-cbe4-41e9-ab5b-002491c856ad)
+
+![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1989a30a-6f53-4174-bc5a-1a55d29f6ac3)
+### CPU
+
+![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/c1b7c089-e4ea-4630-bb3e-83e916fd1a33)
+![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/5f018684-f85e-493a-b803-334f2a332382)
+### MEMORY MANAGEMENT
+
+![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/bf9e78b2-8e53-4c66-8c2a-5da23f06370b)
+### MEMORY ALLOCATIONS
+
+![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/e991de83-9549-497e-b020-f56aa1274b09)
+### ENERGY
+## 3. Micro-Optimizations
+
+## 4. Pos Profiling
