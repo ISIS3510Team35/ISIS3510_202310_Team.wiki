@@ -117,13 +117,16 @@ These numbers provide insights into the memory usage patterns of the application
 # Flutter Team
 ## Pre Profiling
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/144629da-cbe4-41e9-ab5b-002491c856ad)
+Before implementing micro optimizations we can identify problems in terms of CPU usage and Memory leaks.
 
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1989a30a-6f53-4174-bc5a-1a55d29f6ac3)
-### CPU
+### CPU  
+By analysing CPU threads by themselves the threads that have the most usage are 1.raster and 1.ui, the first one is defined to build widgets and logic components, the second one is incharge to take instructions from UI and translates them to the graphics cards. This shows that UI can be inproved overrall.
 
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/c1b7c089-e4ea-4630-bb3e-83e916fd1a33)
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/5f018684-f85e-493a-b803-334f2a332382)
-### MEMORY MANAGEMENT
+### MEMORY MANAGEMENT  
+Memory leaks are present in the app, it can be seen the jigzaw pattern, and recurrent garbage collector actions.
 
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/bf9e78b2-8e53-4c66-8c2a-5da23f06370b)
 ### MEMORY ALLOCATIONS
