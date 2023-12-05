@@ -5,6 +5,35 @@
 
 ## 1. Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue model, and collected data.
 
+### Problem
+
+The University Gastronomic Offer problem revolves around the challenge of providing students with accessible and appealing lunch options near campus. Many students struggle with making a decision about where to have lunch, which might seem like a trivial matter but can have a significant impact on their daily routine and overall well-being. This issue is particularly pertinent in university settings where students often have limited time between classes and other commitments. The problem affects both newcomers who are unfamiliar with the available options and the routines of the campus, as well as experienced students who might be returning to studies after a hiatus or pursuing advanced degrees. Addressing this problem could not only enhance the dining experience for students but also contribute to a more efficient and productive academic environment by minimizing the time and energy spent on deciding where to eat, under complex restrictions of money, diets and group opinion.
+
+### Solution
+
+Our solution, the University Gastronomic Offer mobile application, addresses the common problem faced by university students in finding accessible and appealing lunch options near campus. We offer a comprehensive and user-friendly platform that revolutionizes the dining experience for students, enhancing their overall well-being and academic efficiency.
+
+Key Features:
+
+* **Comprehensive Restaurant Listings:** Our app provides a complete list of restaurants near the university, including the most popular ones located a bit further away. Restaurants are sorted by proximity, making it easy for users to find nearby options.
+
+* **Detailed Menus:** Each restaurant on our app features a detailed menu, organized into sections for easy navigation. Users can browse through the offerings, view prices, and plan their meals accordingly.
+
+* **Student Reviews:** To ensure transparency and help users make informed decisions, we incorporate a dedicated section for student reviews. This allows users to gauge the quality and popularity of each restaurant based on real experiences from their peers.
+
+* **Customized Preferences:** We understand that students have diverse dietary preferences, financial constraints, and food limitations. Our app takes these factors into account, allowing users to filter and search for restaurants that align with their specific needs, whether it's budget-friendly options, dietary restrictions, or group preferences.
+
+### Value Proposal
+
+Our University Gastronomic Offer mobile application offers a one-stop solution to the persistent problem of finding suitable lunch options near campus. It empowers students to make informed choices, save time, and enjoy a more satisfying and diverse dining experience while contributing to a more efficient and productive academic life.
+
+* **Time and Energy Savings:** By offering a convenient platform to explore dining options, our app minimizes the time and energy students spend on deciding where to eat, especially during tight schedules between classes and commitments.
+
+* **Enhanced Well-being:** Making informed dining choices contributes to students' overall well-being by ensuring they have access to meals that align with their preferences and dietary requirements.
+
+* **Boosted Academic Productivity:** Our solution simplifies the dining decision-making, letting students swiftly pick their meals. This means they can concentrate better on their studies and other tasks, making their academic life more productive.
+
+* **Culinary Exploration:** Our app encourages culinary exploration by introducing students to a wide range of restaurants, including hidden gems that might be slightly farther from campus. This promotes a diverse dining experience.
 
 
 
