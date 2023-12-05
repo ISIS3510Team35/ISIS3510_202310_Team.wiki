@@ -170,3 +170,6 @@ These numbers provide insights into the memory usage patterns of the application
 <img width="190" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/e31a5663-fd02-4b5f-b4c8-24ee257aea4c">
 
 ## Functionalities and Design Details
+### Melissa Contreras
+### Santiago Bobadilla
+### Daniel Martínez
