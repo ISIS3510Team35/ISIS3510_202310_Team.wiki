@@ -202,6 +202,38 @@ During the implementation of different views we have used structures that implem
 ### Features Sprint 4
 ### Bussiness Questions Sprint 2
 ### Bussiness Questions Sprint 3
+
+#### Type 1
+
+##### How long did the app take (ms) in average to load ?
+
+- **Importance for the App:** This question is important to us because it directly affects the customer experience and satisfaction. A lower load time represent a better user experience to the user, specially when it's short of time.
+
+- **Why this type:** It's directly relate to type 1 due that has to do with the app's resources and performance.
+
+##### How many app crashes were recorded over the past week?
+
+- **Importance for the App:** This question is important to the team because knowing if the app is crashing frequently is essential for us to take action and fix it. It helps us ensure a smoother user experience and maintain the app's reliability.
+
+- **Why this type:** It's type one because its response relates to the app's performance during user execution.
+
+#### Type 2
+
+##### Which were the students' favorite ?
+
+- **Importance for the App:** This information is important for the user, because they can save their favorite dishes so they can repeat them later, benefiting the experience on the app.
+
+- **Why this type:** It is a type 2 question because the user is the consumer of the answer, so they can see what their favorite dishes are in the application, benefiting the user experience.
+
+#### Type 3
+
+#####  Which section is more frequently used by users, 'My Favorites' or 'Promotions'?
+
+- **Importance for the App:** The developers need this information in order to adjust the view's structure, considering the most frequently used section.
+
+- **Why this type:** Because the user experience is enhanced when developers redesign the view accordingly, but the data is not shown to the user.
+
+
 ### Bussiness Questions Sprint 4
 ### Eventual connectivity strategies
 ### Local storage strategies
