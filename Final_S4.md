@@ -147,18 +147,19 @@ By changing the instantiation, the BLoC element can be correctly dispose when th
 
 2. Prefer primitive types over wrappers, i.e., int vs. Integer
 3. Use indexed loops instead of iterator and for-each loops
-4. Use memory friendly data structures (e.g., ArrayMap, SparseArray)  
+4. Use memory friendly data structures (e.g., ArrayMap, SparseArray)    
 During the implementation of different views we have used structures that implement lazy loading strategies, to avoid memory leaks and avoid rendering components that the user does not see.
 5. Use linters and code analyzers to detect micro-optimization opportunities (e.g., Lint for Android, and infer for iOS)
 6. Use components with transparent backgrounds to avoid overdrawing. In Android you can use the Overdraw detector and Hierarchy Viewer tools to detect overdrawing
 7. Reduce APK and bundle size
-8. Remove unused resources (e.g., bitmaps, files, xmls, etc)
+8. Remove unused resources (e.g., bitmaps, files, xmls, etc)    
+We remove images and files from asset folder that were unused
 9. Use the lifecycle methods properly to avoid memory/energy leaks
 10. Use weak references to avoid memory leaks when doing multithreading
 11. Separation of Concerns
 12. Reusability
 13. Modifiers
-14. Explicit Resource Usage  
+14. Explicit Resource Usage    
 For avoiding using excessive memory for cache from firebase, we defined a maximum cache size, with that we defined an explicit memory usage for retrieving data
 
 ## Pos Profiling
