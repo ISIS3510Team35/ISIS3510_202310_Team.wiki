@@ -155,6 +155,8 @@ These numbers provide insights into the memory usage patterns of the application
 
 ### MEMORY MANAGEMENT
 
+![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1abe48ac-ced4-4769-b62a-13dc4fc1ee54)
+### ENERGY MANAGEMENT
 ## New Views
 * Register View - Melissa Contreras
 <img width="200" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/db954976-6be5-4b79-9d41-dd0e66156b5d">
