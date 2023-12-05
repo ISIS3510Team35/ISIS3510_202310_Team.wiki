@@ -171,5 +171,14 @@ These numbers provide insights into the memory usage patterns of the application
 
 ## Functionalities and Design Details
 ### Melissa Contreras
+#### Features Sprint 2
+#### Features Sprint 3
+#### Features Sprint 4
 ### Santiago Bobadilla
+#### Features Sprint 2
+#### Features Sprint 3
+#### Features Sprint 4
 ### Daniel Martínez
+#### Features Sprint 2
+#### Features Sprint 3
+#### Features Sprint 4
