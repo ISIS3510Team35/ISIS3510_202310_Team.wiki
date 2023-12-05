@@ -236,7 +236,7 @@ For avoiding using excessive memory for cache from firebase, we defined a maximu
 
 4. Display dishes with offers: The dishes with a discount are shown. [What are the restaurants that offer promotions or discounts on the day?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S4#what-are-the-restaurants-that-offer-promotions-or-discounts-on-the-day)
 
-5. Use of filters in dish search: See which filters are used less frequently, as well as their performance. [Which are the less frequently used restaurant filters such as price, type of food, location, and others?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S4#what-are-the-restaurants-that-offer-promotions-or-discounts-on-the-day)
+5. Use of filters in dish search: See which filters are used less frequently, as well as their performance. [Which are the less frequently used restaurant filters such as price, type of food, location, and others?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S4#which-are-the-less-frequently-used-restaurant-filters-such-as-price-type-of-food-location-and-others)
 
 6. Display restaurants organized by proximity to your current location: (Smart Feature)
 
