@@ -132,6 +132,11 @@ These numbers provide insights into the memory usage patterns of the application
 ### ENERGY
 ## Micro-Optimizations
 1. Avoid creating unnecessary objects (e.g., objects inside a loop)
+![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/b38d35ed-8ca3-48f8-8ef0-2c6d33142263)
+The BLoC element was created in the app router and passed to some of the views and created in others, however, it don't allow to correctly dispose the resources, generating memory leaks. 
+![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/dfdbfcfe-8110-4a0b-87c0-b136dc90d6b1)
+By changing the instantiation, the BLoC element can be correctly dispose when the view is deleted, avoiding memory leaks.
+
 2. Prefer primitive types over wrappers, i.e., int vs. Integer
 3. Use indexed loops instead of iterator and for-each loops
 4. Use memory friendly data structures (e.g., ArrayMap, SparseArray)
