@@ -163,9 +163,9 @@ These numbers provide insights into the memory usage patterns of the application
 <img width="200" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/1711f8c2-09cd-4534-8cf2-0754edf49329">
 
 * Forget Password View - Melissa Contreras
-<img width="200" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/31abf9de-3473-4024-b10f-b357d17c0ab2">
+<img width="190" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/31abf9de-3473-4024-b10f-b357d17c0ab2">
 <img width="220" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/5fd93210-4af2-4473-8008-23ef9768ffe0">
 <img width="220" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/33889d68-1b2d-468f-91d1-dc66cb62aac0">
-<img width="200" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/e31a5663-fd02-4b5f-b4c8-24ee257aea4c">
+<img width="190" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/e31a5663-fd02-4b5f-b4c8-24ee257aea4c">
 
 ## Functionalities and Design Details
