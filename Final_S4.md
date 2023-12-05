@@ -183,7 +183,15 @@ By changing the instantiation, the BLoC element can be correctly dispose when th
 <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1dbc94ec-9b32-4286-8882-3aa709bba906">
 <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/fbfeb666-4925-4d6f-9156-09b5df3383a1">
 
+* Home View - Santiago Bobadilla - Melissa Contreras - Daniel Martinez (Top 3, Favoritos, Ofertas, Recomendaciones)
 
+* Detail Plato - Santiago Bobadilla
+
+* Detail Restaurante - Santiago Bobadilla
+
+* All Platos - Santiago Bobadilla
+
+* Results Filtro - Santiago Bobadilla - Daniel Martinez
 
   
 
