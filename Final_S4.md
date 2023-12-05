@@ -185,7 +185,7 @@ For avoiding using excessive memory for cache from firebase, we defined a maximu
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1abe48ac-ced4-4769-b62a-13dc4fc1ee54)
 ### ENERGY MANAGEMENT
 ## New Views
-* Register View - Melissa Contreras - Daniiel Bernal
+* Register View - Melissa Contreras - Daniel Bernal
 <img width="200" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/db954976-6be5-4b79-9d41-dd0e66156b5d">
 <img width="200" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/62669a11-5b59-44eb-ab48-aba4ce3fac29">
 <img width="200" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/d214a90e-50aa-44a3-8b75-77a6dc0efc24">
