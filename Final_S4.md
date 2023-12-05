@@ -40,30 +40,36 @@ Our University Gastronomic Offer mobile application offers a one-stop solution t
 
 ### CPU Threads
 ![CPU_THREADS-BEFORE](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/555e4dd0-62e0-4b79-9bf7-06ceab9147ba)
-For the FuD app the deployment of these threads is driven by the crucial task of retrieving data from diverse external sources, especially when it involves multiple stages like gathering information and filtering down to the selected dish or restaurant.
 
-Within this multithreading architecture, threads collaborate to execute distinct tasks concurrently, including fetching and processing data, and updating the main thread or UI. The substantial thread count doesn't necessarily mean simultaneous execution; threads are instantiated, execute specific tasks, and then terminate upon completion. This dynamic thread management optimizes resource utilization and mitigates congestion.
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/ddbcdd8b-5a59-4a35-9656-6d46f064fa82)
 
-The high number of threads, results from the demanding process of extracting data from external sources. This involves multiple steps, each potentially executed on a separate thread for operational efficiency, such as initiating data requests and handling responses.
+
+The deployment of threads in the FuD app is primarily centered around retrieving data from various external sources. This process is crucial, especially when it involves multiple stages such as gathering information and filtering it down to the selected dish or restaurant.
+
+In this multithreading architecture, threads collaborate to perform different tasks simultaneously. These tasks include fetching and processing data, as well as updating the main thread or UI. Despite a high thread count, it doesn't necessarily mean all threads execute simultaneously. Threads are created, execute specific tasks, and terminate upon completion. This dynamic management optimizes resource usage and reduces congestion.
+
+When the HomeActivity is initiated, the CPU usage reaches its maximum. This occurs because several asynchronous tasks begin to update information if there's a difference in the online version. Additionally, HomeActivity is resource-intensive due to its inclusion of numerous distinct images. While some are stored on disk and others in memory, the policies used for coil (presumably an image loading library) restrict their usage, leading the CPU to exert extra effort.
+
+### Energy Management
 
 ![ENERGY-BEFORE](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/cd7bbfde-6d4b-49c6-ad7c-67ef90d54ec8)
 
-### Energy Management
 In an environment devoid of peaks, the energy consumption throughout the entire scenario remains consistently constant. This sustained stability reflects the dedication of maintaining a steady and low level of energy usage, contributing to an uninterrupted and energy-efficient gastronomic offer experience. The absence of notable fluctuations in energy consumption underlines the app's commitment to providing users with a seamlessly optimized performance across different scenarios.
+
+### Memory Management
 
 ![MEMORY-BEFORE](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/88fb375f-3aec-4743-a638-9ed7c2dac3d6)
 
-### Memory Management
-In the previous graph we could see the memory management of the Tachiyomi app when the user is navigating between screens. We see a rise in the memory allocated for the Native. The reason of this is because for some screens it is needed to process the data, storage files and access to external resources. Also, at the moment of refreshing the UI switching between screens and the increasing number of threads in another reason for this increase in the memory making it go from less than 200mb to more than 300mb in barely seconds.
+In the chart before, we saw how the FuD app manages memory when users switch between screens. The memory used by the main system went up because some screens need to handle data, files, and outside stuff. Also, when the app updates the display between screens and uses more processes, it needs more memory. It went from using less than 200mb to over 300mb in just a few seconds.
 
-The surge in native memory might trigger more frequent garbage collector (GC) calls to free up memory and reclaim unused resources. While GC is essential for memory management, frequent calls can introduce performance overhead, causing intermittent pauses in the application.
-Users might notice occasional stuttering or hiccups in the application's responsiveness, especially during garbage collection events. This can detract from the seamless and smooth user experience that is desirable in any application.
+This increase in memory might make the garbage collector clean up more often to free up space. But when it cleans up, it doesn't actually decrease the memory used. So, every time the garbage collector works, the app ends up using even more memory.
 
-The garbage collector is called 6 times along this process but curiously every time it’s called the memory storage increases never decreases. Meaning that the app every time is going to consume more memory calls the garbage collector.
+When the app opens screens with lots of pictures, that's when it uses the most memory, as shown in the CPU analysis.
+
+### Memory Allocations
 
 ![MEMORY_ALLOCATIONS2-BEFORE](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/560b104d-7209-4971-906e-7ec73fd6aac4)
 
-### Memory Allocations
 1. 500k allocations for Object[]:
 * The high number of allocations for Object[] indicates that the application frequently creates arrays to hold references to objects of various classes. These arrays might be utilized for purposes such as collections or other data structures.
 
@@ -82,37 +88,264 @@ The garbage collector is called 6 times along this process but curiously every t
 These numbers provide insights into the memory usage patterns of the application. Large numbers of allocations may impact the performance and memory footprint of your app.
 
 ## Micro-Optimizations
-1. Avoid creating unnecessary objects (e.g., objects inside a loop)
-* This principle is generally followed in the code of FuD app. There are no obvious unnecessary object creations inside loops or elsewhere.
-2. Avoid creating unnecessary objects inside the View.onDraw Method (Android)
-3. Prefer primitive types over wrappers, i.e., int vs. Integer
-* The FuD app code generally uses primitive types where appropriate. For example, the user ID is represented as Int instead of Integer.
-4. Use indexed loops instead of iterator and for-each loops
-5. Use memory friendly data structures (e.g., ArrayMap, SparseArray)
-6. In Android, avoid using the findViewById frequently. Use binding
-* The FuD app code doesn't use findViewById frequently
-7. Use relative layouts or constraint layouts instead nested linear layouts
-8. Use linters and code analyzers to detect micro-optimization opportunities (e.g., Lint for Android, and infer for iOS)
-9. Use components with transparent backgrounds to avoid overdrawing. In Android you can use the Overdraw detector and Hierarchy Viewer tools to detect overdrawing
-10. Reduce APK and bundle size
-11. Remove unused resources (e.g., bitmaps, files, xmls, etc)
-12. Use the lifecycle methods properly to avoid memory/energy leaks
-13. If you are using inner classes, in Android the classes should be static to avoid leaks generated by strong implicit references
-14. Use weak references to avoid memory leaks when doing multithreading
+- Avoid creating unnecessary objects (e.g., objects inside a loop)
 
-15. Separation of Concerns:
-* The FuD app code is separated for the UI components into smaller functions, making the code more readable and maintainable.
-16. Reusability:
-* In the login screen there are created reusable components like HeaderImage, EmailField, PasswordField, etc., which is good for maintaining a consistent UI and reduces redundancy.
-17. ViewModel Usage:
-* The interaction with the ViewModel is appropriately handled, and state is observed using observeAsState.
-18. Modifiers:
-* We are making use of Modifier to apply styling and layout constraints. This is a key concept in Compose.
-19. Explicit Resource Usage:
-* We've used explicit resource IDs for images and drawables, making it easy to understand and manage resources.
+    This principle is generally followed in the FuD app's code. There are no apparent unnecessary object creations inside loops or elsewhere. That's mainly why we use an MVVM architecture in Kotlin, and we also have a repository pattern, so all the objects that are created are necessary to mantain granularity. In the ViewModels (where aggregation operations are performed before passing information to others), native Kotlin methods like 'sort' are used for organization without creating more objects.
 
-## 4. Pos Profiling
 
+- Avoid creating unnecessary objects inside the View.onDraw Method (Android)
+
+  We don't create any object in the onDraw method, so it can't be micro-optimized in this way
+
+- Prefer primitive types over wrappers, i.e., int vs. Integer
+  
+  The FuD app's code uses primitive types where appropriate. For instance, the user ID is represented as Int instead of Integer. The only cases where primitive variable wrappers aren't used are in LiveData to implement an observer pattern in the ViewModel and the view. This ensures that when there's a change in information, it gets updated. For instance, in the case of the three most recommended products on the home view, if the values change with ``_top3Products.value = top3Products``, it triggers a notification to the view about the change.
+
+  ```kotlin
+  private val _top3Products = MutableLiveData<List<ProductRestaurant>>()
+  val top3Products: LiveData<List<ProductRestaurant>> = _top3Products
+  ```
+
+- In Android, avoid using the findViewById frequently
+
+  The FuD app code doesn't use findViewById frequently because we use Kotlin Composer, a declarative way to recreate the UI.
+
+- Use relative layouts or constraint layouts instead nested linear layouts
+  
+  We do not use relative layouts nor constraints layouts. That is beacause in the applicattion we use a declarative style, Kotlin Composer.
+
+- Use linters and code analyzers to detect micro-optimization opportunities
+
+  A Lint execution for Android was performed, which found various issues in the code. Only those impacting performance were modified
+
+  ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/6fd35a9e-6909-467a-a38e-0d2615018e26)
+
+  - Unused Imported Directives: Libraries that are loaded but not used
+    
+    We removed those unused imported directives to optimize performance when interpreted or compiled.
+
+    <img width="400" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/6481628a-a36a-413b-8887-1efedc4beca3">
+    
+    <img width="400" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/0e2cbb64-6bb4-4457-8673-4242d9630cf8">
+
+
+
+  - Unused Symbols: Variables or values created but never used
+    
+    We removed also all variables created but never used. Like the unused imported directives, if the code is interpreted the app will load this information in memory.
+   
+    <img width="400" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/d43a30d5-6fe3-4dc7-8d37-5b0e7fd34577">
+
+    ```kotlin
+    private val newWordActivityRequestCode = 1
+    ```
+
+    ```kotlin
+    val dbRepository = repository
+    ```
+
+    ```kotlin
+    fun getInfo(infoKey: String) : String {
+         return if (userInfo[infoKey] != null) userInfo[infoKey]!! else ""
+    }
+    ```
+
+  - Control flow with empty body
+   
+    In order to optimize the code we delete al the if and else clauses that were empty.
+
+    ```kotlin
+    override fun onRequestPermissionsResult(
+        requestCode: Int,
+        permissions: Array<out String>,
+        grantResults: IntArray
+    ) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        if(requestCode == 777){
+            if(grantResults.isNotEmpty() && grantResults[0] == PackageManager.PERMISSION_GRANTED){
+                loginViewModel.onLoginSelected()
+            }
+            else {
+            
+            }
+        }
+    }
+    ```
+  - Static Field Leaks
+
+    There are some memory leaks, we send the context in each view model. We improved this, by calling the Application companion (static) object, and stopping sending the context in each view model.
+    
+    ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/52c4e0bb-d186-453b-9208-fa3a5f1c04fc)
+    
+    For doing that we made some changes:
+
+    The original code was:
+
+    ```kotlin
+    class HomeViewModel(private val context: Context, repository: DBRepository) : ViewModel() {
+    ```
+    ```kotlin 
+    class HomeViewModelFactory(private val context: Context, private val repository: DBRepository) :
+      ViewModelProvider.Factory {
+      @RequiresApi(api = Build.VERSION_CODES.O)
+      override fun <T : ViewModel> create(modelClass: Class<T>): T {
+          if (modelClass.isAssignableFrom(HomeViewModel::class.java)) {
+              @Suppress("UNCHECKED_CAST")
+              return HomeViewModel(context, repository) as T
+          }
+          throw IllegalArgumentException("Unknown ViewModel class")
+        }
+      }
+    ```
+    ```kotlin
+    class FuDApplication : Application(), ImageLoaderFactory {
+        ...
+        companion object {
+           ...
+        }
+        ...
+    }
+    ```
+
+    ```kotlin
+    class HomeActivity : ComponentActivity() {
+       private val homeViewModel: HomeViewModel by viewModels {
+           HomeViewModelFactory( this, (application as FuDApplication).repository)
+       }
+       ...
+    }
+    ```
+    The modified code was:
+    
+     ```kotlin
+    class HomeViewModel(repository: DBRepository) : ViewModel() {
+       val context = FuDApplication.getContext()
+    }
+    ```
+
+    ```kotlin 
+    class HomeViewModelFactory(private val repository: DBRepository) :
+      ViewModelProvider.Factory {
+      @RequiresApi(api = Build.VERSION_CODES.O)
+      override fun <T : ViewModel> create(modelClass: Class<T>): T {
+          if (modelClass.isAssignableFrom(HomeViewModel::class.java)) {
+              @Suppress("UNCHECKED_CAST")
+              return HomeViewModel(repository) as T
+          }
+          throw IllegalArgumentException("Unknown ViewModel class")
+        }
+      }
+    ```
+    ```kotlin
+    class FuDApplication : Application(), ImageLoaderFactory {
+        ...
+        companion object {
+           ...
+           fun getContext(): Context {
+             return this.getContext()
+           }
+        }
+        ...
+    }
+    ```
+
+    ```kotlin
+    class HomeActivity : ComponentActivity() {
+       private val homeViewModel: HomeViewModel by viewModels {
+           HomeViewModelFactory( (application as FuDApplication).repository)
+       }
+       ...
+    }
+    ```
+   
+
+- Use components with transparent backgrounds to avoid overdrawing. In Android you can use the Overdraw detector and Hierarchy Viewer tools to detect overdrawing
+  
+  We changed all the scaffolds in Kotlin compose that had white background to transparent.
+
+  <img width="778" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/d89fe026-c84a-496c-b5c8-5481a218487b">
+
+- Reduce APK and bundle size
+
+  Removing unused libraries we effectively reduced APK and bundle size.
+
+- Separation of Concerns:
+
+  The FuD app code is separated for the UI components into smaller functions, making the code more readable and maintainable.
+
+- Reusability
+
+  In the login screen there are created reusable components like HeaderImage, EmailField, PasswordField, etc., which is good for maintaining a consistent UI and reduces redundancy.
+
+- ViewModel Usage
+
+  The interaction with the ViewModel is appropriately handled, and state is observed using observeAsState.
+
+- Modifiers
+
+  We are making use of Modifier to apply styling and layout constraints. This is a key concept in Compose.
+
+- Explicit Resource Usage:
+
+  We've used explicit resource IDs for images and drawables, making it easy to understand and manage resources.
+
+## Pos Profiling
+
+### CPU Threads
+
+![WhatsApp Image 2023-12-04 at 21 04 47_f52d4a29](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/47a44b77-6fb5-4ded-bc5d-aad39a4087ca)
+
+As we can see the micro-optimization had effect on the CPU, in the previous running the CPU was close to 100% in the most demanding tasks (pulling data). Here, although still some optmization improvements remaining, it is clear there was a reduction of the processing effort (is now in 80-90%).
+
+### Energy Management
+
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/0b2ea81f-4894-4f4e-82b1-30ab304ac27f)
+
+The energy management has a very similar behavior with respect to the previous running. We did not expect improvements in this aspect because just in very hard processing conditions the energy changes but as expected it
+
+### Memory Management
+
+![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/b89f6033-31aa-405a-bfae-b6911bb6f025)
+
+This management was heavily impacted by the microptimizations. Probably, the elimination of the memory leaks (send application context in each view model) was the most important microptimization that cause this memory reductions.
+
+## Views
+
+- LoginView (Daniel Bernal)
+  
+  <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/a5873172-e523-4340-9f13-28c78c9569ba">
+
+- ForgotPasswordView (Daniel Bernal) **NEW VIEW SPRINT 4**
+
+  <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/7c8ca218-04eb-4ff7-a5e0-15b5e84cb7ee">
+
+- RegisterView (Daniel Bernal) **NEW VIEW SPRINT 4**
+
+  <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/bd8510bc-eb30-4323-b5bb-b5e9b8023da7">
+
+- HomeView
+  - Original: Daniel F. Gómez B.
+  - Latest Update (BQs and Features): Daniel F. Gómez B., Juan Pablo Martinez, Daniel Bernal
+   
+   <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/f31f986d-9a81-4e3f-92fe-6b1da859b61d">
+   <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/6fc3a207-8022-4d20-b78f-41b2ec231078">
+
+- ListView (Daniel F. Gómez B.) **NEW VIEW SPRINT 4**
+  
+  <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/66528e6b-55eb-4fcd-ba45-bc52df8ac5eb">
+
+- RestaurantView and ProductView (Juan Pablo Martinez)
+  
+  <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/c7cbb953-4676-4423-9359-b88c86aea7f4">
+
+- SearchView (Daniel F. Gómez B.)
+  
+  <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/e36e28a2-ab9e-4a33-a515-6d49522fad57">
+  <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/bbff3678-2e5a-4941-b796-ca312bb60617">
+
+- AccountView (Juan Pablo Martinez) **NEW VIEW SPRINT 4**
+  
+  <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/29b114f5-6c17-4e87-a0c5-e3c91a49aeb2">
 
 # Flutter Team
 ## Pre Profiling
@@ -257,95 +490,95 @@ In terms of CPU, the threads activity was better distribuited in comparisson to 
 
 ### Features Sprint 4
 
-10. Display the most consulted restaurants by the user. [Which are the most frequently consulted restaurants of the user?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S4#which-are-the-most-frequently-consulted-restaurants-of-the-user)
+10. List of Dishes by Hour in Day (Breakfast, Lunch and Dinner)
 
 11. Display recommended dishes to the users based in the most used filters ('vegetarian' or 'vegan'): (Smart Feature)
 
-### Bussiness Questions Sprint 2
+## Bussiness Questions Sprint 2
 
-#### Type 2
+### Type 2
 
-##### What are the restaurants that offer promotions or discounts on the day?
+#### What are the restaurants that offer promotions or discounts on the day?
 
 - **Importance for the App:** When the user is searching for new dining places on a tight budget, having access to various discounts and daily deals is beneficial for their knowledge.
 
 - **Why this type:** This question focuses on improving the user experience by showing the user the different places that have discounts on the day.
 
-##### What are the top-rated restaurants near campus?
+### What are the top-rated restaurants near campus?
 
 - **Importance for the App:** To satisfy this data-drive question, the app need to have a rating feature. 
 
 - **Why this type:** For the user is important to know which are the better restaurants close to the university.
 
-#### Type 3
+### Type 3
 
-#####  Which are the less frequently used restaurant filters such as price, type of food, location, and others?
+####  Which are the less frequently used restaurant filters such as price, type of food, location, and others?
 
 - **Importance for the App:** Is essential because it informs the developer about the filters that users don't frequently use. Consequently, the developer can consider whether to retain or remove these less-utilized filtering functionalities. 
 
 - **Why this type:** The developer has to evaluate which are the core features he needs to maintain, so he may consider remove functionalities related to filtering that are not used.
 
-### Bussiness Questions Sprint 3
+## Bussiness Questions Sprint 3
 
-#### Type 1
+### Type 1
 
-##### How long did the app take (ms) in average to load ?
+#### How long did the app take (ms) in average to load ?
 
 - **Importance for the App:** This question is important to us because it directly affects the customer experience and satisfaction. A lower load time represent a better user experience to the user, specially when it's short of time.
 
 - **Why this type:** It's directly relate to type 1 due that has to do with the app's resources and performance.
 
-##### How many app crashes were recorded over the past week?
+#### How many app crashes were recorded over the past week?
 
 - **Importance for the App:** This question is important to the team because knowing if the app is crashing frequently is essential for us to take action and fix it. It helps us ensure a smoother user experience and maintain the app's reliability.
 
 - **Why this type:** It's type one because its response relates to the app's performance during user execution.
 
-#### Type 2
+### Type 2
 
-##### Which were the students' favorite ?
+#### Which were the students' favorite ?
 
 - **Importance for the App:** This information is important for the user, because they can save their favorite dishes so they can repeat them later, benefiting the experience on the app.
 
 - **Why this type:** It is a type 2 question because the user is the consumer of the answer, so they can see what their favorite dishes are in the application, benefiting the user experience.
 
-#### Type 3
+### Type 3
 
-#####  Which section is more frequently used by users, 'My Favorites' or 'Promotions'?
+####  Which section is more frequently used by users, 'My Favorites' or 'Promotions'?
 
 - **Importance for the App:** The developers need this information in order to adjust the view's structure, considering the most frequently used section.
 
 - **Why this type:** Because the user experience is enhanced when developers redesign the view accordingly, but the data is not shown to the user.
 
 
-### Bussiness Questions Sprint 4
+## Bussiness Questions Sprint 4
 
 
-#### Type 2
+### Type 2
 
-##### Which are the most frequently consulted restaurants of the user?
+#### Which are the most frequently consulted restaurants of the user?
 
 - **Importance for the App:** This question is important to us cause it's on line with the main purpose of the app: the user can find gastronomic offer that fits it's desires. 
 
 - **Why this type:** The user may want to recap what he usually get's for lunch and the price he end paying for it to decide at the moment what to do (User experience interaction).
 
-#### Type 3
+### Type 3
 
-#####  Which view of the application is the one in which the user spends the least time?
+####  Which view of the application is the one in which the user spends the least time?
 
 - **Importance for the App:** Let developers know what application view is not being used consistently by the end user, so they can be removed or redesigned to increase usability.
 
 - **Why this type:** The developer has to evaluate which are the views he needs to maintain, so he may consider removing or redesigning those views that users see the least amount of time.
 
-#### Type 4
+### Type 4
 
-##### What are the peak dining hours and preferred cuisine choices of university students in our app during the last semester?
+#### What are the peak dining hours and preferred cuisine choices of university students in our app during the last semester?
 
 - **Importance for the App:** This data is valuable for third-party companies, such as restaurants and food delivery services, as it allows them to optimize their staffing and menu offerings to cater to the preferences and busy hours of university students.
 
 - **Why this type:** Our business can monetize this data by offering insights and trends to local restaurants, helping them make informed decisions on operating hours and menu diversity to attract and serve more students effectively.
 
-### Eventual connectivity strategies
+## Eventual connectivity strategies
 In order to define a complete schema for handling the eventual connectivity scenarios, we are dividing them into the different views.
 
 ### Login View
@@ -427,8 +660,8 @@ To establish the best strategies, we address several key aspects:
 - Block the requests until the connection is available.
 - Implement specific policies for disk and memory usage
 
-### Local storage strategies
-## Caching Images in Disk (Cache falling back to network)
+## Local storage strategies
+### Caching Images in Disk (Cache falling back to network)
 
 In our app, we employ local storage to cache images efficiently. The Coil library automates this process, but for optimizing storage usage, we manually configure certain parameters. Our objective is to ensure that we don't excessively consume device storage, so we've established a policy where a maximum of 3% of the available storage space is allocated for caching images locally. To maintain traceability we also set the cache directory (cacheDir) as the location for storing these images. This setting is not the default, but it helps the device identify which information can be deleted in case the disk runs out of space.
 
@@ -445,7 +678,7 @@ ImageLoader(this).newBuilder()
 
 When caching images on local disk we use the strategy falling back to network, . As a result we do not perform network checks to determine if we already have the image stored locally, if we store a image in local disk the likelyhood that the image change is very low and also is also not sensible data that will cause problems if it is not updated. This strategy optimizes performance and minimizes unnecessary network requests.
 
-## Database (Cache then network)
+### Database (Cache then network)
 
 We use a database to store information related to dishes, restaurants, and user data. To enhance data retrieval speed and manage offline resources efficiently, we have implemented the Repository pattern. Our primary approach for handling eventual connectivity issues is "Cache then Network." In order to decrease loading times, we first fetch cached data. After that, the repository invokes a singleton network object within a coroutine, which consults the data collection stored in Firebase and updates information as required.
 
@@ -455,7 +688,7 @@ In the next image it can be seen how we handled the information. All these layer
 ![image](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/49533662/c432e3ed-164f-4a5b-9ab6-cef3cb609465)
 Source: https://marcoatschaefer.medium.com/onion-architecture-explained-building-maintainable-software-54996ff8e464
 
-### Multi-threading strategies
+## Multi-threading strategies
 
 - Loading Images Asynchorinusly. In that case we use multiple threads.
 
@@ -463,8 +696,8 @@ Source: https://marcoatschaefer.medium.com/onion-architecture-explained-building
 
 - Making requests to internet.
 
-### Caching strategies
-ur implementation uses chache images in memory. The library used in images in both plattforms allows for set caching policies. In this case we set a percentage of the application available memory. Also we check the weak references option that allows to the Garbage Collector free space dinamically if the device runs out of memory.
+## Caching strategies
+This implementation uses chache images in memory. The library used in images in both plattforms allows for set caching policies. In this case we set a percentage of the application available memory. Also we check the weak references option that allows to the Garbage Collector free space dinamically if the device runs out of memory.
 
 ```kotlin
 ImageLoader(this).newBuilder()
