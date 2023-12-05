@@ -174,12 +174,13 @@ We remove images and files from asset folder that were unused
 For avoiding using excessive memory for cache from firebase, we defined a maximum cache size, with that we defined an explicit memory usage for retrieving data
 
 ## Pos Profiling
-
+The profiler after applying micro optimizations shown better performance in terms of memory and CPU.
+The average memory consumption was 300MB, 50MB bellow the pre-optimization scenario, with peeks up to 350MB, in the last scenario the peek was above 500MB.  
+In terms of CPU, the threads activity was better distribuited in comparisson to the last scenario. Energy consumption was constant bettween scenarios.  
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1d592da7-a030-408c-bcc6-2075e87ff2e0)
+### CUP
 
-![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/52d6e9a8-5e1e-44b0-9a98-51562c499c0f)
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/e4c51e1c-8214-4bfa-a434-1e059cec2af7)
-
 ### MEMORY MANAGEMENT
 
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1abe48ac-ced4-4769-b62a-13dc4fc1ee54)
