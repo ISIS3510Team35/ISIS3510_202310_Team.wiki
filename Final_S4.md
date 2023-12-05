@@ -142,3 +142,4 @@ These numbers provide insights into the memory usage patterns of the application
 ### MEMORY MANAGEMENT
 
 ## New Views
+## Functionalities and Design Details
