@@ -35,6 +35,7 @@ Our University Gastronomic Offer mobile application offers a one-stop solution t
 
 * **Culinary Exploration:** Our app encourages culinary exploration by introducing students to a wide range of restaurants, including hidden gems that might be slightly farther from campus. This promotes a diverse dining experience.
 
+# Kotlin Team
 ## 2. Pre Profiling
 
 ### CPU Threads
