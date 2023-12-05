@@ -108,3 +108,6 @@ These numbers provide insights into the memory usage patterns of the application
 ## 3. Micro-Optimizations
 
 ## 4. Pos Profiling
+
+![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/30a54f05-8304-46bd-be00-b49e4428fab5)
+### MEMORY MANAGEMENT
