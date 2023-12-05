@@ -156,11 +156,11 @@ These numbers provide insights into the memory usage patterns of the application
 ### MEMORY MANAGEMENT
 
 ## New Views
-Register View - Melissa Contreras
+* Register View - Melissa Contreras
 <img width="100" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/db954976-6be5-4b79-9d41-dd0e66156b5d">
 <img width="100" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/62669a11-5b59-44eb-ab48-aba4ce3fac29">
 <img width="100" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/d214a90e-50aa-44a3-8b75-77a6dc0efc24">
 <img width="100" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/1711f8c2-09cd-4534-8cf2-0754edf49329">
-Forget Password View - Melissa Contreras
+* Forget Password View - Melissa Contreras
 
 ## Functionalities and Design Details
