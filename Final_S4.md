@@ -207,6 +207,23 @@ For avoiding using excessive memory for cache from firebase, we defined a maximu
 
 ## Functionalities and Design Details
 ### Features Sprint 2
+
+1. Authentication: BD Connection.
+
+2. Obtaining dishes and restaurants: BD Connection.
+
+3. Display top-rated dishes on the home screen: They are sorted by the dish's rating (Smart Feature). [What are the top-rated restaurants near campus?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S4)
+
+4. Display dishes with offers: The dishes with a discount are shown. [What are the restaurants that offer promotions or discounts on the day?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S4)
+
+5. Use of filters in dish search: See which filters are used less frequently, as well as their performance. [Which are the less frequently used restaurant filters such as price, type of food, location, and others?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S4)
+
+6. Display restaurants organized by proximity to your current location: (Smart Feature)
+
+7. When you enter the university's range, it indicates that you are within the valid range of the application. (CAF/SM)
+
+8. Redirect to Google Maps when searching for a restaurant's location: (External Services)
+
 ### Features Sprint 3
 ### Features Sprint 4
 ### Bussiness Questions Sprint 2
