@@ -145,8 +145,6 @@ These numbers provide insights into the memory usage patterns of the application
 12. Reusability
 13. Modifiers
 14. Explicit Resource Usage
-15. Delete dead code
-15. Delete unused importations
 
 ## Pos Profiling
 
@@ -179,7 +177,9 @@ These numbers provide insights into the memory usage patterns of the application
 <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1dbc94ec-9b32-4286-8882-3aa709bba906">
 <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/fbfeb666-4925-4d6f-9156-09b5df3383a1">
 
-
+* 
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/4c15092f-7a6b-4b3f-9535-984456bf21e5">
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/d0ecd76f-31b3-4b17-b2af-587bc75ff756">
 
   
 
