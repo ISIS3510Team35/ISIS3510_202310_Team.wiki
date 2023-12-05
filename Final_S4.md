@@ -164,13 +164,13 @@ By changing the instantiation, the BLoC element can be correctly dispose when th
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1abe48ac-ced4-4769-b62a-13dc4fc1ee54)
 ### ENERGY MANAGEMENT
 ## New Views
-* Register View - Melissa Contreras
+* Register View - Melissa Contreras - Daniiel Bernal
 <img width="200" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/db954976-6be5-4b79-9d41-dd0e66156b5d">
 <img width="200" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/62669a11-5b59-44eb-ab48-aba4ce3fac29">
 <img width="200" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/d214a90e-50aa-44a3-8b75-77a6dc0efc24">
 <img width="200" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/1711f8c2-09cd-4534-8cf2-0754edf49329">
 
-* Forget Password View - Melissa Contreras
+* Forget Password View - Melissa Contreras - Daniel Bernal
 <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/69613310/50efc4fc-c772-4bc4-86da-719f5de53953">
 <img width="190" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/31abf9de-3473-4024-b10f-b357d17c0ab2">
 <img width="220" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/5fd93210-4af2-4473-8008-23ef9768ffe0">
@@ -200,3 +200,5 @@ By changing the instantiation, the BLoC element can be correctly dispose when th
 ### Local storage strategies
 ### Multi-threading strategies
 ### Caching strategies
+
+## Ethics Video
