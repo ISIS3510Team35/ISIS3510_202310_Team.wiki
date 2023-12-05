@@ -225,7 +225,7 @@ For avoiding using excessive memory for cache from firebase, we defined a maximu
 8. Redirect to Google Maps when searching for a restaurant's location: (External Services)
 
 ### Features Sprint 3
-9. Show the favorite plates of the user.
+9. Show the favorite plates of the user. [Which were the students' favorite?](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/wiki/Final_S4)
 
 ### Features Sprint 4
 
