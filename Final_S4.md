@@ -193,22 +193,23 @@ For avoiding using excessive memory for cache from firebase, we defined a maximu
 <img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/fbfeb666-4925-4d6f-9156-09b5df3383a1">
 
 * Home View - Santiago Bobadilla - Melissa Contreras - Daniel Martinez (Top 3, Favoritos, Ofertas, Recomendaciones)
-![10](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/089d1d87-db05-421d-83b3-5cc4b1babee5)
-![11](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/bfd13c62-aca3-4bcc-8b1e-6b0357356ed0)
-![12](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/3bdcdd5f-e13e-4f83-9b5f-7e44a586013d)
-![13](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/884caa03-5326-4911-8dae-b60ce2454e63)
+
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/089d1d87-db05-421d-83b3-5cc4b1babee5">
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/bfd13c62-aca3-4bcc-8b1e-6b0357356ed0">
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/3bdcdd5f-e13e-4f83-9b5f-7e44a586013d">
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/884caa03-5326-4911-8dae-b60ce2454e63">
 
 * Detail Plato - Santiago Bobadilla
-![14](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/4e7fad96-a398-40cb-83f6-4c40e79e2aa8)
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/4e7fad96-a398-40cb-83f6-4c40e79e2aa8">
 
 * Detail Restaurante - Santiago Bobadilla
-![15](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/8a31e5a3-697e-497b-bc49-50832ffcba3d)
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/8a31e5a3-697e-497b-bc49-50832ffcba3d">
 
 * All Platos - Santiago Bobadilla
-![16](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/c265ca37-3c77-47a4-9113-6c2b3aff886a)
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/c265ca37-3c77-47a4-9113-6c2b3aff886a">
 
 * Results Filtro - Santiago Bobadilla - Daniel Martinez
-![17](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/646376d2-9382-4bbe-8cd0-0e9474f773f7)
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/646376d2-9382-4bbe-8cd0-0e9474f773f7">
 
   
 
