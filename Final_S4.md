@@ -19,8 +19,6 @@ Key Features:
 
 * **Detailed Menus:** Each restaurant on our app features a detailed menu, organized into sections for easy navigation. Users can browse through the offerings, view prices, and plan their meals accordingly.
 
-* **Student Reviews:** To ensure transparency and help users make informed decisions, we incorporate a dedicated section for student reviews. This allows users to gauge the quality and popularity of each restaurant based on real experiences from their peers.
-
 * **Customized Preferences:** We understand that students have diverse dietary preferences, financial constraints, and food limitations. Our app takes these factors into account, allowing users to filter and search for restaurants that align with their specific needs, whether it's budget-friendly options, dietary restrictions, or group preferences.
 
 ### Value Proposal
