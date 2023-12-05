@@ -1,11 +1,11 @@
 # Sprint 4 - Deliverable
-***
+
 ## Links to Code
 
 * [Flutter](https://github.com/ISIS3510Team35/FlutterTeam)
 * [Kotlin](https://github.com/ISIS3510Team35/KotlinTeam)
 
-## 1. Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue model, and collected data.
+## Propose and justify the value proposition of your app
 
 ### Problem
 
@@ -15,7 +15,7 @@ The University Gastronomic Offer problem revolves around the challenge of provid
 
 Our solution, the University Gastronomic Offer mobile application, addresses the common problem faced by university students in finding accessible and appealing lunch options near campus. We offer a comprehensive and user-friendly platform that revolutionizes the dining experience for students, enhancing their overall well-being and academic efficiency.
 
-Key Features:
+### Key Features:
 
 * **Comprehensive Restaurant Listings:** Our app provides a complete list of restaurants near the university, including the most popular ones located a bit further away. Restaurants are sorted by proximity, making it easy for users to find nearby options.
 
@@ -35,14 +35,9 @@ Our University Gastronomic Offer mobile application offers a one-stop solution t
 
 * **Culinary Exploration:** Our app encourages culinary exploration by introducing students to a wide range of restaurants, including hidden gems that might be slightly farther from campus. This promotes a diverse dining experience.
 
-
-
-
-
-
 ## 2. Pre Profiling
 
-### CPU_THREADS
+### CPU Threads
 ![CPU_THREADS-BEFORE](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/555e4dd0-62e0-4b79-9bf7-06ceab9147ba)
 For the FuD app the deployment of these threads is driven by the crucial task of retrieving data from diverse external sources, especially when it involves multiple stages like gathering information and filtering down to the selected dish or restaurant.
 
@@ -52,12 +47,12 @@ The high number of threads, results from the demanding process of extracting dat
 
 ![ENERGY-BEFORE](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/cd7bbfde-6d4b-49c6-ad7c-67ef90d54ec8)
 
-### ENERGY MANAGEMENT
+### Energy Management
 In an environment devoid of peaks, the energy consumption throughout the entire scenario remains consistently constant. This sustained stability reflects the dedication of maintaining a steady and low level of energy usage, contributing to an uninterrupted and energy-efficient gastronomic offer experience. The absence of notable fluctuations in energy consumption underlines the app's commitment to providing users with a seamlessly optimized performance across different scenarios.
 
 ![MEMORY-BEFORE](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/88fb375f-3aec-4743-a638-9ed7c2dac3d6)
 
-### MEMORY MANAGEMENT
+### Memory Management
 In the previous graph we could see the memory management of the Tachiyomi app when the user is navigating between screens. We see a rise in the memory allocated for the Native. The reason of this is because for some screens it is needed to process the data, storage files and access to external resources. Also, at the moment of refreshing the UI switching between screens and the increasing number of threads in another reason for this increase in the memory making it go from less than 200mb to more than 300mb in barely seconds.
 
 The surge in native memory might trigger more frequent garbage collector (GC) calls to free up memory and reclaim unused resources. While GC is essential for memory management, frequent calls can introduce performance overhead, causing intermittent pauses in the application.
@@ -67,7 +62,7 @@ The garbage collector is called 6 times along this process but curiously every t
 
 ![MEMORY_ALLOCATIONS2-BEFORE](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/560b104d-7209-4971-906e-7ec73fd6aac4)
 
-### MEMORY ALLOCATIONS
+### Memory Allocations
 1. 500k allocations for Object[]:
 * The high number of allocations for Object[] indicates that the application frequently creates arrays to hold references to objects of various classes. These arrays might be utilized for purposes such as collections or other data structures.
 
