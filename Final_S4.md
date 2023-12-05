@@ -170,24 +170,9 @@ These numbers provide insights into the memory usage patterns of the application
 <img width="190" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/e31a5663-fd02-4b5f-b4c8-24ee257aea4c">
 
 ## Functionalities and Design Details
-### Melissa Contreras
-#### Features Sprint 2
-#### Features Sprint 3
-#### Features Sprint 4
-#### Bussiness Questions Sprint 2
-#### Bussiness Questions Sprint 3
-#### Bussiness Questions Sprint 4
-### Santiago Bobadilla
-#### Features Sprint 2
-#### Features Sprint 3
-#### Features Sprint 4
-#### Bussiness Questions Sprint 2
-#### Bussiness Questions Sprint 3
-#### Bussiness Questions Sprint 4
-### Daniel Martínez
-#### Features Sprint 2
-#### Features Sprint 3
-#### Features Sprint 4
-#### Bussiness Questions Sprint 2
-#### Bussiness Questions Sprint 3
-#### Bussiness Questions Sprint 4
+### Features Sprint 2
+### Features Sprint 3
+### Features Sprint 4
+### Bussiness Questions Sprint 2
+### Bussiness Questions Sprint 3
+### Bussiness Questions Sprint 4
