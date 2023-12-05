@@ -141,6 +141,7 @@ By changing the instantiation, the BLoC element can be correctly dispose when th
 2. Prefer primitive types over wrappers, i.e., int vs. Integer
 3. Use indexed loops instead of iterator and for-each loops
 4. Use memory friendly data structures (e.g., ArrayMap, SparseArray)
+During the implementation of different views we have used structures that implement lazy loading strategies, to avoid memory leaks and avoid rendering components that the user does not see.
 5. Use linters and code analyzers to detect micro-optimization opportunities (e.g., Lint for Android, and infer for iOS)
 6. Use components with transparent backgrounds to avoid overdrawing. In Android you can use the Overdraw detector and Hierarchy Viewer tools to detect overdrawing
 7. Reduce APK and bundle size
@@ -185,25 +186,15 @@ By changing the instantiation, the BLoC element can be correctly dispose when th
 
 * Home View - Santiago Bobadilla - Melissa Contreras - Daniel Martinez (Top 3, Favoritos, Ofertas, Recomendaciones)
 
-![10](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/b88ef28e-dcf6-4a32-a023-52348a19a2ee)
-![11](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/991e0c31-6b21-44f2-9618-9f043943fdb3)
-![12](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/d2e9faba-0e33-4a16-93f8-7970cc015abc)
-![13](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/a9493aec-9e5f-413a-aa99-dfab8e17373f)
-
 * Detail Plato - Santiago Bobadilla
-![14](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/f8083eed-919c-44dc-a085-86c376a36df3)
-
 
 * Detail Restaurante - Santiago Bobadilla
-![15](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/42f7ed07-4375-4c91-a2d4-8db8190b36e1)
-
 
 * All Platos - Santiago Bobadilla
-![16](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/b62cfb69-10ca-4f1e-886b-d3e9c0bbd2ed)
-
 
 * Results Filtro - Santiago Bobadilla - Daniel Martinez
-![17](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60121052/70a1e72b-b629-4c71-8021-3e4362dbfc29)
+
+  
 
 ## Functionalities and Design Details
 ### Features Sprint 2
