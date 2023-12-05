@@ -129,10 +129,14 @@ By analysing CPU threads by themselves the threads that have the most usage are 
 Memory leaks are present in the app, it can be seen the jigzaw pattern, and recurrent garbage collector actions, those are indicators of poor memory management. The garbage collector actions are not visible in terms of effectiveness, indicating issues of memory allocations.
 
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/bf9e78b2-8e53-4c66-8c2a-5da23f06370b)
-### MEMORY ALLOCATIONS
+### MEMORY ALLOCATIONS  
+As said in the last section, there are issues in terms of memory allocation, by profiling it can be identified that in a short timespan there was up to 280 K memory allocations and 93K deallocations, with up to 1.700.700 B in overrall shallow size of LinkedHashMap elements, this is somethig that needs to be improved to achive a better performance app.
+
 
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/e991de83-9549-497e-b020-f56aa1274b09)
-### ENERGY
+### ENERGY  
+Finally, in terms of energy comsumptions we found a consistence usage with a low impact, so it can be said that there aren't  energy leaks.
+
 ## Micro-Optimizations
 1. Avoid creating unnecessary objects (e.g., objects inside a loop)
 <img width="400" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/b38d35ed-8ca3-48f8-8ef0-2c6d33142263">
