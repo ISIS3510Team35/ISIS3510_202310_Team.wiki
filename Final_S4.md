@@ -176,3 +176,7 @@ These numbers provide insights into the memory usage patterns of the application
 ### Bussiness Questions Sprint 2
 ### Bussiness Questions Sprint 3
 ### Bussiness Questions Sprint 4
+### Eventual connectivity strategies
+### Local storage strategies
+### Multi-threading strategies
+### Caching strategies
