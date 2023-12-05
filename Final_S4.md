@@ -290,6 +290,32 @@ For avoiding using excessive memory for cache from firebase, we defined a maximu
 
 
 ### Bussiness Questions Sprint 4
+
+
+#### Type 2
+
+##### Which are the most frequently consulted restaurants of the user?
+
+- **Importance for the App:** This question is important to us cause it's on line with the main purpose of the app: the user can find gastronomic offer that fits it's desires. 
+
+- **Why this type:** The user may want to recap what he usually get's for lunch and the price he end paying for it to decide at the moment what to do (User experience interaction).
+
+#### Type 3
+
+#####  Which view of the application is the one in which the user spends the least time?
+
+- **Importance for the App:** Let developers know what application view is not being used consistently by the end user, so they can be removed or redesigned to increase usability.
+
+- **Why this type:** The developer has to evaluate which are the views he needs to maintain, so he may consider removing or redesigning those views that users see the least amount of time.
+
+#### Type 4
+
+##### What are the peak dining hours and preferred cuisine choices of university students in our app during the last semester?
+
+- **Importance for the App:** This data is valuable for third-party companies, such as restaurants and food delivery services, as it allows them to optimize their staffing and menu offerings to cater to the preferences and busy hours of university students.
+
+- **Why this type:** Our business can monetize this data by offering insights and trends to local restaurants, helping them make informed decisions on operating hours and menu diversity to attract and serve more students effectively.
+
 ### Eventual connectivity strategies
 In order to define a complete schema for handling the eventual connectivity scenarios, we are dividing them into the different views.
 
