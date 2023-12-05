@@ -36,7 +36,7 @@ Our University Gastronomic Offer mobile application offers a one-stop solution t
 * **Culinary Exploration:** Our app encourages culinary exploration by introducing students to a wide range of restaurants, including hidden gems that might be slightly farther from campus. This promotes a diverse dining experience.
 
 # Kotlin Team
-## 2. Pre Profiling
+## Pre Profiling
 
 ### CPU Threads
 ![CPU_THREADS-BEFORE](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/78066378/555e4dd0-62e0-4b79-9bf7-06ceab9147ba)
@@ -81,7 +81,7 @@ The garbage collector is called 6 times along this process but curiously every t
 
 These numbers provide insights into the memory usage patterns of the application. Large numbers of allocations may impact the performance and memory footprint of your app.
 
-## 3. Micro-Optimizations
+## Micro-Optimizations
 1. Avoid creating unnecessary objects (e.g., objects inside a loop)
 * This principle is generally followed in the code of FuD app. There are no obvious unnecessary object creations inside loops or elsewhere.
 2. Avoid creating unnecessary objects inside the View.onDraw Method (Android)
@@ -115,7 +115,7 @@ These numbers provide insights into the memory usage patterns of the application
 
 
 # Flutter Team
-## 2. Pre Profiling
+## Pre Profiling
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/144629da-cbe4-41e9-ab5b-002491c856ad)
 
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1989a30a-6f53-4174-bc5a-1a55d29f6ac3)
@@ -130,9 +130,9 @@ These numbers provide insights into the memory usage patterns of the application
 
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/e991de83-9549-497e-b020-f56aa1274b09)
 ### ENERGY
-## 3. Micro-Optimizations
+## Micro-Optimizations
 
-## 4. Pos Profiling
+## Pos Profiling
 
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1d592da7-a030-408c-bcc6-2075e87ff2e0)
 
@@ -140,3 +140,5 @@ These numbers provide insights into the memory usage patterns of the application
 ![imagen](https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/e4c51e1c-8214-4bfa-a434-1e059cec2af7)
 
 ### MEMORY MANAGEMENT
+
+## New Views
