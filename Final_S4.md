@@ -174,11 +174,20 @@ These numbers provide insights into the memory usage patterns of the application
 #### Features Sprint 2
 #### Features Sprint 3
 #### Features Sprint 4
+#### Bussiness Questions Sprint 2
+#### Bussiness Questions Sprint 3
+#### Bussiness Questions Sprint 4
 ### Santiago Bobadilla
 #### Features Sprint 2
 #### Features Sprint 3
 #### Features Sprint 4
+#### Bussiness Questions Sprint 2
+#### Bussiness Questions Sprint 3
+#### Bussiness Questions Sprint 4
 ### Daniel Martínez
 #### Features Sprint 2
 #### Features Sprint 3
 #### Features Sprint 4
+#### Bussiness Questions Sprint 2
+#### Bussiness Questions Sprint 3
+#### Bussiness Questions Sprint 4
