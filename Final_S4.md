@@ -145,6 +145,8 @@ These numbers provide insights into the memory usage patterns of the application
 12. Reusability
 13. Modifiers
 14. Explicit Resource Usage
+15. Delete dead code
+15. Delete unused importations
 
 ## Pos Profiling
 
