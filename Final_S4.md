@@ -225,8 +225,34 @@ For avoiding using excessive memory for cache from firebase, we defined a maximu
 8. Redirect to Google Maps when searching for a restaurant's location: (External Services)
 
 ### Features Sprint 3
+9. Show the favorite plates of the user.
+
 ### Features Sprint 4
+
 ### Bussiness Questions Sprint 2
+
+### Type 2
+
+#### What are the restaurants that offer promotions or discounts on the day?
+
+- **Importance for the App:** When the user is searching for new dining places on a tight budget, having access to various discounts and daily deals is beneficial for their knowledge.
+
+- **Why this type:** This question focuses on improving the user experience by showing the user the different places that have discounts on the day.
+
+#### What are the top-rated restaurants near campus?
+
+- **Importance for the App:** To satisfy this data-drive question, the app need to have a rating feature. 
+
+- **Why this type:** For the user is important to know which are the better restaurants close to the university.
+
+### Type 3
+
+####  Which are the less frequently used restaurant filters such as price, type of food, location, and others?
+
+- **Importance for the App:** Is essential because it informs the developer about the filters that users don't frequently use. Consequently, the developer can consider whether to retain or remove these less-utilized filtering functionalities. 
+
+- **Why this type:** The developer has to evaluate which are the core features he needs to maintain, so he may consider remove functionalities related to filtering that are not used.
+
 ### Bussiness Questions Sprint 3
 
 #### Type 1
