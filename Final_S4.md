@@ -171,6 +171,16 @@ These numbers provide insights into the memory usage patterns of the application
 <img width="220" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/33889d68-1b2d-468f-91d1-dc66cb62aac0">
 <img width="190" alt="image" src="https://github.com/ISIS3510Team35/FlutterTeam/assets/69613310/e31a5663-fd02-4b5f-b4c8-24ee257aea4c">
 
+* Account View - Daniel Martínez
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/24eb41cf-1654-46cf-bff0-df2401e71147">
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/2c8e95fb-7cfc-4019-83b3-9fd01a053fd7">
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/1dbc94ec-9b32-4286-8882-3aa709bba906">
+<img width="180" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/60227192/fbfeb666-4925-4d6f-9156-09b5df3383a1">
+
+
+
+  
+
 ## Functionalities and Design Details
 ### Features Sprint 2
 ### Features Sprint 3
