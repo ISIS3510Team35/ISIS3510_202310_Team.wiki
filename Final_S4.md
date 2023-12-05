@@ -146,30 +146,36 @@ The BLoC element was created in the app router and passed to some of the views a
 By changing the instantiation, the BLoC element can be correctly dispose when the view is deleted, avoiding memory leaks.
 
 2. Prefer primitive types over wrappers, i.e., int vs. Integer
-3. Use indexed loops instead of iterator and for-each loops
-4. Use memory friendly data structures (e.g., ArrayMap, SparseArray)  
-  
-During the implementation of different views we have used structures that implement lazy loading strategies, to avoid memory leaks and avoid rendering components that the user does not see.
+lib/services/models/plate_model.dart
+<img width="492" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/69613310/71e5b274-6ece-4ec7-8248-3793c7fdb33f">
 
-5. Use linters and code analyzers to detect micro-optimization opportunities (e.g., Lint for Android, and infer for iOS)
-6. Use components with transparent backgrounds to avoid overdrawing. In Android you can use the Overdraw detector and Hierarchy Viewer tools to detect overdrawing  
+The last are the examples of the primitive type we use in all the project.
+
+3. Use indexed loops instead of iterator and for-each loops
+lib/services/resources/firebase_logic.dart
+<img width="896" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/69613310/676b93b4-6fde-4df7-aa37-d472d767aee4">
+
+We only use indexed loops in all the code we build, like in the example above.
+
+4. Use memory friendly data structures (e.g., ArrayMap, SparseArray)  
+lib/services/resources/firebase_logic.dart
+<img width="1024" alt="image" src="https://github.com/ISIS3510Team35/ISIS3510_202310_Team/assets/69613310/f2609970-8bef-4817-b191-6e712b8264ee">
+  
+During the implementation of different views we have used structures like Map for implement some of the funcionalities in the app
+
+5. Use components with transparent backgrounds to avoid overdrawing. In Android you can use the Overdraw detector and Hierarchy Viewer tools to detect overdrawing  
 
 By using flutter we avoid overdrawing
   
-7. Reduce APK and bundle size  
+6. Reduce APK and bundle size  
   
 We removed dead code to reduce APK and bundle size.
 
-8. Remove unused resources (e.g., bitmaps, files, xmls, etc)  
+7. Remove unused resources (e.g., bitmaps, files, xmls, etc)  
   
 We remove images and files from asset folder that were unused
 
-9. Use the lifecycle methods properly to avoid memory/energy leaks
-10. Use weak references to avoid memory leaks when doing multithreading
-11. Separation of Concerns
-12. Reusability
-13. Modifiers
-14. Explicit Resource Usage  
+8. Explicit Resource Usage  
   
 For avoiding using excessive memory for cache from firebase, we defined a maximum cache size, with that we defined an explicit memory usage for retrieving data
 
